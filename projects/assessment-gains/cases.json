@@ -1,0 +1,115 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "scores": [
+        {
+          "learner": "A",
+          "phase": "pre",
+          "score": 3
+        },
+        {
+          "learner": "A",
+          "phase": "post",
+          "score": 7
+        },
+        {
+          "learner": "B",
+          "phase": "pre",
+          "score": 8
+        },
+        {
+          "learner": "C",
+          "phase": "pre",
+          "score": 5
+        },
+        {
+          "learner": "C",
+          "phase": "post",
+          "score": 4
+        }
+      ]
+    },
+    "expected": [
+      {
+        "learner": "A",
+        "pre": 3,
+        "post": 7,
+        "gain": 4
+      },
+      {
+        "learner": "C",
+        "pre": 5,
+        "post": 4,
+        "gain": -1
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "scores": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "scores": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "scores": [
+        {
+          "learner": "C",
+          "phase": "post",
+          "score": 4
+        },
+        {
+          "learner": "C",
+          "phase": "pre",
+          "score": 5
+        },
+        {
+          "learner": "B",
+          "phase": "pre",
+          "score": 8
+        },
+        {
+          "learner": "A",
+          "phase": "post",
+          "score": 7
+        },
+        {
+          "learner": "A",
+          "phase": "pre",
+          "score": 3
+        }
+      ]
+    },
+    "expected": [
+      {
+        "learner": "A",
+        "pre": 3,
+        "post": 7,
+        "gain": 4
+      },
+      {
+        "learner": "C",
+        "pre": 5,
+        "post": 4,
+        "gain": -1
+      }
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "children": [
+    {
+      "record": "1",
+      "parent": "A"
+    },
+    {
+      "record": "2",
+      "parent": "B"
+    },
+    {
+      "record": "3",
+      "parent": "C"
+    }
+  ],
+  "parents": [
+    {
+      "parent": "A"
+    },
+    {
+      "parent": "C"
+    },
+    {
+      "parent": "C"
+    }
+  ]
+}

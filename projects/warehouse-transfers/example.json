@@ -1,0 +1,22 @@
+{
+  "moves": [
+    {
+      "origin": "A",
+      "destination": "B",
+      "sku": "x",
+      "units": 5
+    },
+    {
+      "origin": "B",
+      "destination": "C",
+      "sku": "x",
+      "units": 2
+    },
+    {
+      "origin": "C",
+      "destination": "C",
+      "sku": "y",
+      "units": 1
+    }
+  ]
+}

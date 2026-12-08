@@ -1,0 +1,107 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "children": [
+        {
+          "record": "1",
+          "parent": "A"
+        },
+        {
+          "record": "2",
+          "parent": "B"
+        },
+        {
+          "record": "3",
+          "parent": "C"
+        }
+      ],
+      "parents": [
+        {
+          "parent": "A"
+        },
+        {
+          "parent": "C"
+        },
+        {
+          "parent": "C"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "record": "2",
+        "parent": "B"
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "children": [],
+      "parents": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "children": [
+        {}
+      ],
+      "parents": [
+        {
+          "parent": "A"
+        },
+        {
+          "parent": "C"
+        },
+        {
+          "parent": "C"
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "children": [
+        {
+          "record": "3",
+          "parent": "C"
+        },
+        {
+          "record": "2",
+          "parent": "B"
+        },
+        {
+          "record": "1",
+          "parent": "A"
+        }
+      ],
+      "parents": [
+        {
+          "parent": "C"
+        },
+        {
+          "parent": "C"
+        },
+        {
+          "parent": "A"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "record": "2",
+        "parent": "B"
+      }
+    ]
+  }
+]

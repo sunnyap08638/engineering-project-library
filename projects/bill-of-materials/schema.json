@@ -1,0 +1,11 @@
+{
+  "orders": {
+    "assembly": "TEXT",
+    "qty": "INTEGER"
+  },
+  "components": {
+    "assembly": "TEXT",
+    "component": "TEXT",
+    "qty": "INTEGER"
+  }
+}

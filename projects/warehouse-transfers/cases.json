@@ -1,0 +1,117 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "moves": [
+        {
+          "origin": "A",
+          "destination": "B",
+          "sku": "x",
+          "units": 5
+        },
+        {
+          "origin": "B",
+          "destination": "C",
+          "sku": "x",
+          "units": 2
+        },
+        {
+          "origin": "C",
+          "destination": "C",
+          "sku": "y",
+          "units": 1
+        }
+      ]
+    },
+    "expected": [
+      {
+        "site": "A",
+        "sku": "x",
+        "net": -5
+      },
+      {
+        "site": "B",
+        "sku": "x",
+        "net": 3
+      },
+      {
+        "site": "C",
+        "sku": "x",
+        "net": 2
+      },
+      {
+        "site": "C",
+        "sku": "y",
+        "net": 0
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "moves": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "moves": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "moves": [
+        {
+          "origin": "C",
+          "destination": "C",
+          "sku": "y",
+          "units": 1
+        },
+        {
+          "origin": "B",
+          "destination": "C",
+          "sku": "x",
+          "units": 2
+        },
+        {
+          "origin": "A",
+          "destination": "B",
+          "sku": "x",
+          "units": 5
+        }
+      ]
+    },
+    "expected": [
+      {
+        "site": "A",
+        "sku": "x",
+        "net": -5
+      },
+      {
+        "site": "B",
+        "sku": "x",
+        "net": 3
+      },
+      {
+        "site": "C",
+        "sku": "x",
+        "net": 2
+      },
+      {
+        "site": "C",
+        "sku": "y",
+        "net": 0
+      }
+    ]
+  }
+]

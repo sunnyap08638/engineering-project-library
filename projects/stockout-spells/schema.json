@@ -1,0 +1,7 @@
+{
+  "stocks": {
+    "sku": "TEXT",
+    "day": "INTEGER",
+    "units": "INTEGER"
+  }
+}

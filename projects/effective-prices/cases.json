@@ -1,0 +1,132 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "orders": [
+        {
+          "line": "A",
+          "sku": "pen",
+          "day": 5
+        },
+        {
+          "line": "B",
+          "sku": "pen",
+          "day": 1
+        },
+        {
+          "line": "C",
+          "sku": "pen",
+          "day": 7
+        }
+      ],
+      "prices": [
+        {
+          "sku": "pen",
+          "day": 2,
+          "cents": 9
+        },
+        {
+          "sku": "pen",
+          "day": 7,
+          "cents": 12
+        }
+      ]
+    },
+    "expected": [
+      {
+        "line": "A",
+        "price_cents": 9
+      },
+      {
+        "line": "B",
+        "price_cents": null
+      },
+      {
+        "line": "C",
+        "price_cents": 12
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "orders": [],
+      "prices": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "orders": [
+        {}
+      ],
+      "prices": [
+        {
+          "sku": "pen",
+          "day": 2,
+          "cents": 9
+        },
+        {
+          "sku": "pen",
+          "day": 7,
+          "cents": 12
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "orders": [
+        {
+          "line": "C",
+          "sku": "pen",
+          "day": 7
+        },
+        {
+          "line": "B",
+          "sku": "pen",
+          "day": 1
+        },
+        {
+          "line": "A",
+          "sku": "pen",
+          "day": 5
+        }
+      ],
+      "prices": [
+        {
+          "sku": "pen",
+          "day": 7,
+          "cents": 12
+        },
+        {
+          "sku": "pen",
+          "day": 2,
+          "cents": 9
+        }
+      ]
+    },
+    "expected": [
+      {
+        "line": "A",
+        "price_cents": 9
+      },
+      {
+        "line": "B",
+        "price_cents": null
+      },
+      {
+        "line": "C",
+        "price_cents": 12
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "activity": {
+    "account": "TEXT",
+    "week": "INTEGER"
+  }
+}

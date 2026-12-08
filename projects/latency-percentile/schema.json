@@ -1,0 +1,6 @@
+{
+  "requests": {
+    "endpoint": "TEXT",
+    "ms": "INTEGER"
+  }
+}

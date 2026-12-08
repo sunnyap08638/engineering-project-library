@@ -1,0 +1,12 @@
+{
+  "id": "caption-timing",
+  "title": "Caption Timing Auditor",
+  "bullet": "Checks subtitle cue durations, overlaps and reading speed against a configurable threshold.",
+  "tags": [
+    "Python",
+    "subtitles",
+    "captioning",
+    "media QA"
+  ],
+  "category": "Media, geometry and model evaluation"
+}

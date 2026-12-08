@@ -1,0 +1,14 @@
+{
+  "conversions": {
+    "conversion": "TEXT",
+    "visitor": "TEXT",
+    "t": "INTEGER",
+    "lookback": "INTEGER"
+  },
+  "touches": {
+    "id": "TEXT",
+    "visitor": "TEXT",
+    "t": "INTEGER",
+    "channel": "TEXT"
+  }
+}

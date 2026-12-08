@@ -1,0 +1,85 @@
+[
+  {
+    "name": "coalescing and retry",
+    "input": {
+      "size": 8,
+      "events": [
+        [
+          "alloc",
+          "a",
+          3
+        ],
+        [
+          "alloc",
+          "b",
+          4
+        ],
+        [
+          "alloc",
+          "x",
+          2
+        ],
+        [
+          "free",
+          "a"
+        ],
+        [
+          "free",
+          "b"
+        ],
+        [
+          "alloc",
+          "c",
+          7
+        ]
+      ]
+    },
+    "expected": {
+      "live": {
+        "c": [
+          0,
+          7
+        ]
+      },
+      "free": [
+        [
+          7,
+          1
+        ]
+      ],
+      "failed": [
+        "x"
+      ]
+    }
+  },
+  {
+    "name": "no allocation",
+    "input": {
+      "size": 2,
+      "events": []
+    },
+    "expected": {
+      "live": {},
+      "free": [
+        [
+          0,
+          2
+        ]
+      ],
+      "failed": []
+    }
+  },
+  {
+    "name": "unknown release",
+    "input": {
+      "size": 1,
+      "events": [
+        [
+          "free",
+          "x"
+        ]
+      ]
+    },
+    "error": "unknown allocation"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "id": "subscription-movement",
+  "title": "Subscription Revenue Movements",
+  "bullet": "Classifies recurring revenue transitions as new, expansion, contraction or churn.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "subscription analytics",
+    "recurring revenue"
+  ],
+  "category": "Data engineering and product analytics"
+}

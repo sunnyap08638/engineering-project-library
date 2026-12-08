@@ -1,0 +1,20 @@
+{
+  "participants": [
+    {
+      "arm": "control",
+      "converted": 1
+    },
+    {
+      "arm": "control",
+      "converted": 0
+    },
+    {
+      "arm": "variant",
+      "converted": 1
+    },
+    {
+      "arm": "variant",
+      "converted": 1
+    }
+  ]
+}

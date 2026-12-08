@@ -1,0 +1,11 @@
+{
+  "id": "edit-distance",
+  "title": "Spelling Candidate Ranker",
+  "bullet": "Ranks spelling candidates by Levenshtein distance using a rolling dynamic-programming row.",
+  "tags": [
+    "Python",
+    "edit distance",
+    "text processing"
+  ],
+  "category": "Algorithms and optimization"
+}

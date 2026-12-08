@@ -1,0 +1,57 @@
+[
+  {
+    "name": "dead band retains state",
+    "input": {
+      "low": 18,
+      "high": 21,
+      "initial_on": false,
+      "readings": [
+        20,
+        18,
+        19,
+        20,
+        21,
+        20
+      ]
+    },
+    "expected": {
+      "changes": [
+        {
+          "sample": 1,
+          "on": true
+        },
+        {
+          "sample": 4,
+          "on": false
+        }
+      ],
+      "final_on": false
+    }
+  },
+  {
+    "name": "no transitions",
+    "input": {
+      "low": 1,
+      "high": 3,
+      "initial_on": true,
+      "readings": [
+        2,
+        2
+      ]
+    },
+    "expected": {
+      "changes": [],
+      "final_on": true
+    }
+  },
+  {
+    "name": "invalid band",
+    "input": {
+      "low": 1,
+      "high": 1,
+      "initial_on": true,
+      "readings": []
+    },
+    "error": "thresholds"
+  }
+]

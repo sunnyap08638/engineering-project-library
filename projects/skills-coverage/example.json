@@ -1,0 +1,30 @@
+{
+  "requirements": [
+    {
+      "skill": "CAD",
+      "minimum": 2
+    },
+    {
+      "skill": "SQL",
+      "minimum": 1
+    },
+    {
+      "skill": "QA",
+      "minimum": 1
+    }
+  ],
+  "roster": [
+    {
+      "person": "A",
+      "skill": "CAD"
+    },
+    {
+      "person": "A",
+      "skill": "CAD"
+    },
+    {
+      "person": "B",
+      "skill": "SQL"
+    }
+  ]
+}

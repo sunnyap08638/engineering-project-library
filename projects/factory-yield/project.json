@@ -1,0 +1,12 @@
+{
+  "id": "factory-yield",
+  "title": "First Pass Yield Tracker",
+  "bullet": "Calculates first-pass yield from the initial inspection of each unit at each work center.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "manufacturing",
+    "quality engineering"
+  ],
+  "category": "Manufacturing and logistics"
+}

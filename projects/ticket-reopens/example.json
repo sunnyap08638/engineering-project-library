@@ -1,0 +1,29 @@
+{
+  "updates": [
+    {
+      "ticket": "x",
+      "t": 0,
+      "status": "open"
+    },
+    {
+      "ticket": "x",
+      "t": 1,
+      "status": "closed"
+    },
+    {
+      "ticket": "x",
+      "t": 2,
+      "status": "open"
+    },
+    {
+      "ticket": "x",
+      "t": 3,
+      "status": "open"
+    },
+    {
+      "ticket": "y",
+      "t": 1,
+      "status": "open"
+    }
+  ]
+}

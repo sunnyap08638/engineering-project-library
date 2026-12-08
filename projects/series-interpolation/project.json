@@ -1,0 +1,11 @@
+{
+  "id": "series-interpolation",
+  "title": "Missing Reading Interpolator",
+  "bullet": "Fills interior missing sensor readings using linear interpolation on actual timestamps.",
+  "tags": [
+    "Python",
+    "sensor analytics",
+    "interpolation"
+  ],
+  "category": "Applied computing and embedded systems"
+}

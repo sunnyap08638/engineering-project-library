@@ -1,0 +1,12 @@
+{
+  "id": "build-flakiness",
+  "title": "Build Retry Outcome Analyzer",
+  "bullet": "Identifies test cases that failed and passed within the same build across retries.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "continuous integration",
+    "flaky tests"
+  ],
+  "category": "Reliability and infrastructure"
+}

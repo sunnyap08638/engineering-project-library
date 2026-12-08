@@ -1,0 +1,141 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "accounts": [
+        {
+          "account": "A"
+        },
+        {
+          "account": "B"
+        }
+      ],
+      "features": [
+        {
+          "feature": "chat"
+        },
+        {
+          "feature": "search"
+        }
+      ],
+      "events": [
+        {
+          "account": "A",
+          "feature": "chat"
+        },
+        {
+          "account": "A",
+          "feature": "chat"
+        },
+        {
+          "account": "A",
+          "feature": "beta"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "account": "A",
+        "adopted": 1,
+        "coverage_pct": 50
+      },
+      {
+        "account": "B",
+        "adopted": 0,
+        "coverage_pct": 0
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "accounts": [],
+      "features": [],
+      "events": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "accounts": [
+        {}
+      ],
+      "features": [
+        {
+          "feature": "chat"
+        },
+        {
+          "feature": "search"
+        }
+      ],
+      "events": [
+        {
+          "account": "A",
+          "feature": "chat"
+        },
+        {
+          "account": "A",
+          "feature": "chat"
+        },
+        {
+          "account": "A",
+          "feature": "beta"
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "accounts": [
+        {
+          "account": "B"
+        },
+        {
+          "account": "A"
+        }
+      ],
+      "features": [
+        {
+          "feature": "search"
+        },
+        {
+          "feature": "chat"
+        }
+      ],
+      "events": [
+        {
+          "account": "A",
+          "feature": "beta"
+        },
+        {
+          "account": "A",
+          "feature": "chat"
+        },
+        {
+          "account": "A",
+          "feature": "chat"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "account": "A",
+        "adopted": 1,
+        "coverage_pct": 50
+      },
+      {
+        "account": "B",
+        "adopted": 0,
+        "coverage_pct": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "id": "work-order-dwell",
+  "title": "Work Order Stage Dwell",
+  "bullet": "Totals time spent in each production stage using successive work-order transitions.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "process analysis",
+    "manufacturing operations"
+  ],
+  "category": "Manufacturing and logistics"
+}

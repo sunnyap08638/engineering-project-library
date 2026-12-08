@@ -1,0 +1,144 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "prior": [
+        {
+          "key": "a",
+          "value": "1"
+        },
+        {
+          "key": "b",
+          "value": "2"
+        },
+        {
+          "key": "c",
+          "value": "3"
+        }
+      ],
+      "current": [
+        {
+          "key": "a",
+          "value": "1"
+        },
+        {
+          "key": "b",
+          "value": "4"
+        },
+        {
+          "key": "d",
+          "value": "5"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "key": "b",
+        "before": "2",
+        "after": "4",
+        "action": "update"
+      },
+      {
+        "key": "c",
+        "before": "3",
+        "after": null,
+        "action": "delete"
+      },
+      {
+        "key": "d",
+        "before": null,
+        "after": "5",
+        "action": "insert"
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "prior": [],
+      "current": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "prior": [
+        {}
+      ],
+      "current": [
+        {
+          "key": "a",
+          "value": "1"
+        },
+        {
+          "key": "b",
+          "value": "4"
+        },
+        {
+          "key": "d",
+          "value": "5"
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "prior": [
+        {
+          "key": "c",
+          "value": "3"
+        },
+        {
+          "key": "b",
+          "value": "2"
+        },
+        {
+          "key": "a",
+          "value": "1"
+        }
+      ],
+      "current": [
+        {
+          "key": "d",
+          "value": "5"
+        },
+        {
+          "key": "b",
+          "value": "4"
+        },
+        {
+          "key": "a",
+          "value": "1"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "key": "b",
+        "before": "2",
+        "after": "4",
+        "action": "update"
+      },
+      {
+        "key": "c",
+        "before": "3",
+        "after": null,
+        "action": "delete"
+      },
+      {
+        "key": "d",
+        "before": null,
+        "after": "5",
+        "action": "insert"
+      }
+    ]
+  }
+]

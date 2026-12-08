@@ -1,0 +1,12 @@
+{
+  "id": "dimension-history",
+  "title": "Dimension Validity Builder",
+  "bullet": "Builds effective intervals for dimension attributes and collapses consecutive repeated values.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "data warehousing",
+    "slowly changing dimensions"
+  ],
+  "category": "Data engineering and product analytics"
+}

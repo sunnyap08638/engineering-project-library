@@ -1,0 +1,66 @@
+[
+  {
+    "name": "burst and refill",
+    "input": {
+      "capacity": 3,
+      "refill": 1,
+      "requests": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          9,
+          4
+        ]
+      ]
+    },
+    "expected": {
+      "admitted": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "remaining": 3
+    }
+  },
+  {
+    "name": "idle",
+    "input": {
+      "capacity": 2,
+      "refill": 0,
+      "requests": []
+    },
+    "expected": {
+      "admitted": [],
+      "remaining": 2
+    }
+  },
+  {
+    "name": "time reversed",
+    "input": {
+      "capacity": 1,
+      "refill": 1,
+      "requests": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "error": "order"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "id": "lexical-retrieval",
+  "title": "TF-IDF Document Retriever",
+  "bullet": "Ranks documents using token frequency and smoothed inverse document frequency for query terms.",
+  "tags": [
+    "Python",
+    "information retrieval",
+    "TF-IDF",
+    "search indexing"
+  ],
+  "category": "Applied computing and embedded systems"
+}

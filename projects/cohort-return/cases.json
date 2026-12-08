@@ -1,0 +1,140 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "members": [
+        {
+          "member": "A",
+          "month": 11
+        },
+        {
+          "member": "B",
+          "month": 11
+        },
+        {
+          "member": "C",
+          "month": 12
+        }
+      ],
+      "activity": [
+        {
+          "member": "A",
+          "month": 12
+        },
+        {
+          "member": "A",
+          "month": 12
+        },
+        {
+          "member": "B",
+          "month": 13
+        },
+        {
+          "member": "C",
+          "month": 13
+        }
+      ]
+    },
+    "expected": [
+      {
+        "cohort": 11,
+        "signed_up": 2,
+        "retained": 1
+      },
+      {
+        "cohort": 12,
+        "signed_up": 1,
+        "retained": 1
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "members": [],
+      "activity": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "members": [
+        {}
+      ],
+      "activity": [
+        {
+          "member": "A",
+          "month": 12
+        },
+        {
+          "member": "A",
+          "month": 12
+        },
+        {
+          "member": "B",
+          "month": 13
+        },
+        {
+          "member": "C",
+          "month": 13
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "members": [
+        {
+          "member": "C",
+          "month": 12
+        },
+        {
+          "member": "B",
+          "month": 11
+        },
+        {
+          "member": "A",
+          "month": 11
+        }
+      ],
+      "activity": [
+        {
+          "member": "C",
+          "month": 13
+        },
+        {
+          "member": "B",
+          "month": 13
+        },
+        {
+          "member": "A",
+          "month": 12
+        },
+        {
+          "member": "A",
+          "month": 12
+        }
+      ]
+    },
+    "expected": [
+      {
+        "cohort": 11,
+        "signed_up": 2,
+        "retained": 1
+      },
+      {
+        "cohort": 12,
+        "signed_up": 1,
+        "retained": 1
+      }
+    ]
+  }
+]

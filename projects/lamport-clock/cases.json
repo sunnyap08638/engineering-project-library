@@ -1,0 +1,67 @@
+[
+  {
+    "name": "causal receive",
+    "input": {
+      "trace": [
+        [
+          "a",
+          "local",
+          ""
+        ],
+        [
+          "a",
+          "send",
+          "m"
+        ],
+        [
+          "b",
+          "receive",
+          "m"
+        ],
+        [
+          "b",
+          "local",
+          ""
+        ]
+      ]
+    },
+    "expected": [
+      [
+        "a",
+        1
+      ],
+      [
+        "a",
+        2
+      ],
+      [
+        "b",
+        3
+      ],
+      [
+        "b",
+        4
+      ]
+    ]
+  },
+  {
+    "name": "empty",
+    "input": {
+      "trace": []
+    },
+    "expected": []
+  },
+  {
+    "name": "unknown message",
+    "input": {
+      "trace": [
+        [
+          "a",
+          "receive",
+          "m"
+        ]
+      ]
+    },
+    "error": "without send"
+  }
+]

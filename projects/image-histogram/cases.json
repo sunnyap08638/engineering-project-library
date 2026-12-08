@@ -1,0 +1,55 @@
+[
+  {
+    "name": "compressed tonal range",
+    "input": {
+      "pixels": [
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          10
+        ]
+      ]
+    },
+    "expected": [
+      [
+        0,
+        0
+      ],
+      [
+        128,
+        255
+      ]
+    ]
+  },
+  {
+    "name": "uniform",
+    "input": {
+      "pixels": [
+        [
+          45,
+          45
+        ]
+      ]
+    },
+    "expected": [
+      [
+        45,
+        45
+      ]
+    ]
+  },
+  {
+    "name": "out of range",
+    "input": {
+      "pixels": [
+        [
+          256
+        ]
+      ]
+    },
+    "error": "grayscale"
+  }
+]

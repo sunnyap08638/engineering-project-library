@@ -1,0 +1,28 @@
+{
+  "rooms": [
+    {
+      "room": "lab",
+      "capacity": 6
+    }
+  ],
+  "bookings": [
+    {
+      "room": "lab",
+      "start": 0,
+      "stop": 5,
+      "attendees": 4
+    },
+    {
+      "room": "lab",
+      "start": 2,
+      "stop": 7,
+      "attendees": 3
+    },
+    {
+      "room": "lab",
+      "start": 5,
+      "stop": 6,
+      "attendees": 1
+    }
+  ]
+}

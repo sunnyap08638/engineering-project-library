@@ -1,0 +1,12 @@
+{
+  "id": "replica-counter",
+  "title": "Replica Counter Merge",
+  "bullet": "Merges grow-only counter replicas component by component and computes their converged value.",
+  "tags": [
+    "Python",
+    "distributed systems",
+    "CRDT",
+    "replication"
+  ],
+  "category": "Backend and distributed systems"
+}

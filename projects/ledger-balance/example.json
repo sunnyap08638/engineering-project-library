@@ -1,0 +1,24 @@
+{
+  "postings": [
+    {
+      "journal": "X",
+      "debit": 60,
+      "credit": 0
+    },
+    {
+      "journal": "X",
+      "debit": 0,
+      "credit": 50
+    },
+    {
+      "journal": "Y",
+      "debit": 25,
+      "credit": 0
+    },
+    {
+      "journal": "Y",
+      "debit": 0,
+      "credit": 25
+    }
+  ]
+}

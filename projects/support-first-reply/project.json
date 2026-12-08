@@ -1,0 +1,12 @@
+{
+  "id": "support-first-reply",
+  "title": "Support First Reply Timer",
+  "bullet": "Measures elapsed time from ticket opening to the first agent reply and counts tickets awaiting a response.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "customer support",
+    "response time"
+  ],
+  "category": "Operations and customer analytics"
+}

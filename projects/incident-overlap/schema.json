@@ -1,0 +1,8 @@
+{
+  "incidents": {
+    "incident": "TEXT",
+    "service": "TEXT",
+    "start": "INTEGER",
+    "stop": "INTEGER"
+  }
+}

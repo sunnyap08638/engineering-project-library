@@ -1,0 +1,12 @@
+{
+  "id": "html-outline",
+  "title": "HTML Heading Outline Audit",
+  "bullet": "Extracts document headings, normalizes nested text and flags skipped heading levels.",
+  "tags": [
+    "Python",
+    "accessibility",
+    "HTML",
+    "document structure"
+  ],
+  "category": "Developer tools and data formats"
+}

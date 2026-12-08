@@ -1,0 +1,12 @@
+{
+  "id": "transit-headways",
+  "title": "Transit Headway Monitor",
+  "bullet": "Compares observed departure spacing with a route target and identifies bunched or delayed services.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "transportation",
+    "service frequency"
+  ],
+  "category": "Manufacturing and logistics"
+}

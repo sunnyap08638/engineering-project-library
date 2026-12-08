@@ -1,0 +1,36 @@
+{
+  "datasets": [
+    {
+      "dataset": "A",
+      "as_of": 20,
+      "max_age": 5
+    },
+    {
+      "dataset": "B",
+      "as_of": 20,
+      "max_age": 5
+    },
+    {
+      "dataset": "C",
+      "as_of": 20,
+      "max_age": 5
+    }
+  ],
+  "runs": [
+    {
+      "dataset": "A",
+      "t": 14,
+      "outcome": "ok"
+    },
+    {
+      "dataset": "A",
+      "t": 20,
+      "outcome": "failed"
+    },
+    {
+      "dataset": "B",
+      "t": 15,
+      "outcome": "ok"
+    }
+  ]
+}

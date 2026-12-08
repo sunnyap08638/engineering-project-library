@@ -1,0 +1,117 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "readings": [
+        {
+          "meter": "A",
+          "t": 0,
+          "reading": 10
+        },
+        {
+          "meter": "A",
+          "t": 1,
+          "reading": 15
+        },
+        {
+          "meter": "A",
+          "t": 2,
+          "reading": 2
+        },
+        {
+          "meter": "A",
+          "t": 3,
+          "reading": 3
+        }
+      ]
+    },
+    "expected": [
+      {
+        "meter": "A",
+        "t": 1,
+        "observed_units": 5,
+        "reset": 0
+      },
+      {
+        "meter": "A",
+        "t": 2,
+        "observed_units": 2,
+        "reset": 1
+      },
+      {
+        "meter": "A",
+        "t": 3,
+        "observed_units": 1,
+        "reset": 0
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "readings": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "readings": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "readings": [
+        {
+          "meter": "A",
+          "t": 3,
+          "reading": 3
+        },
+        {
+          "meter": "A",
+          "t": 2,
+          "reading": 2
+        },
+        {
+          "meter": "A",
+          "t": 1,
+          "reading": 15
+        },
+        {
+          "meter": "A",
+          "t": 0,
+          "reading": 10
+        }
+      ]
+    },
+    "expected": [
+      {
+        "meter": "A",
+        "t": 1,
+        "observed_units": 5,
+        "reset": 0
+      },
+      {
+        "meter": "A",
+        "t": 2,
+        "observed_units": 2,
+        "reset": 1
+      },
+      {
+        "meter": "A",
+        "t": 3,
+        "observed_units": 1,
+        "reset": 0
+      }
+    ]
+  }
+]

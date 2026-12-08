@@ -1,0 +1,11 @@
+{
+  "services": {
+    "service": "TEXT",
+    "active": "INTEGER"
+  },
+  "owners": {
+    "service": "TEXT",
+    "owner": "TEXT",
+    "role": "TEXT"
+  }
+}

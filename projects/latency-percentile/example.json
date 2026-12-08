@@ -1,0 +1,24 @@
+{
+  "requests": [
+    {
+      "endpoint": "/feed",
+      "ms": 8
+    },
+    {
+      "endpoint": "/feed",
+      "ms": 1
+    },
+    {
+      "endpoint": "/feed",
+      "ms": 3
+    },
+    {
+      "endpoint": "/feed",
+      "ms": 4
+    },
+    {
+      "endpoint": "/ping",
+      "ms": 2
+    }
+  ]
+}

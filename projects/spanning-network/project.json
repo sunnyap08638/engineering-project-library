@@ -1,0 +1,11 @@
+{
+  "id": "spanning-network",
+  "title": "Minimum Cable Layout",
+  "bullet": "Selects minimum-cost cable links for a connected site plan using Kruskal's algorithm.",
+  "tags": [
+    "Python",
+    "minimum spanning tree",
+    "network planning"
+  ],
+  "category": "Algorithms and optimization"
+}

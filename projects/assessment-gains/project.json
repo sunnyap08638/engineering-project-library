@@ -1,0 +1,12 @@
+{
+  "id": "assessment-gains",
+  "title": "Paired Assessment Gains",
+  "bullet": "Pairs pre- and post-assessment scores within each learner and reports changes for complete pairs.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "learning analytics",
+    "paired analysis"
+  ],
+  "category": "Operations and customer analytics"
+}

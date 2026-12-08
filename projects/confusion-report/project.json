@@ -1,0 +1,11 @@
+{
+  "id": "confusion-report",
+  "title": "Classifier Error Breakdown",
+  "bullet": "Computes one-vs-rest precision, recall and support per label from multiclass predictions.",
+  "tags": [
+    "Python",
+    "machine learning",
+    "model evaluation"
+  ],
+  "category": "Media, geometry and model evaluation"
+}

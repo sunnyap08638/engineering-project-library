@@ -1,0 +1,12 @@
+{
+  "id": "meter-deltas",
+  "title": "Reset-Aware Meter Consumption",
+  "bullet": "Derives interval consumption from cumulative meter readings and flags counter resets.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "energy analytics",
+    "metering"
+  ],
+  "category": "Manufacturing and logistics"
+}

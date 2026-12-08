@@ -1,0 +1,6 @@
+{
+  "events": {
+    "template": "TEXT",
+    "period": "TEXT"
+  }
+}

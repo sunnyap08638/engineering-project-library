@@ -1,0 +1,58 @@
+[
+  {
+    "name": "indirect route",
+    "input": {
+      "edges": [
+        [
+          "A",
+          "C",
+          9
+        ],
+        [
+          "A",
+          "B",
+          2
+        ],
+        [
+          "B",
+          "C",
+          3
+        ]
+      ],
+      "start": "A",
+      "end": "C"
+    },
+    "expected": {
+      "minutes": 5,
+      "route": [
+        "A",
+        "B",
+        "C"
+      ]
+    }
+  },
+  {
+    "name": "disconnected",
+    "input": {
+      "edges": [],
+      "start": "A",
+      "end": "B"
+    },
+    "expected": null
+  },
+  {
+    "name": "negative edge",
+    "input": {
+      "edges": [
+        [
+          "A",
+          "B",
+          -1
+        ]
+      ],
+      "start": "A",
+      "end": "B"
+    },
+    "error": "nonnegative"
+  }
+]

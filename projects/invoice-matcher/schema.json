@@ -1,0 +1,10 @@
+{
+  "invoices": {
+    "invoice": "TEXT",
+    "cents": "INTEGER"
+  },
+  "payments": {
+    "invoice": "TEXT",
+    "cents": "INTEGER"
+  }
+}

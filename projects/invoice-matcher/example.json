@@ -1,0 +1,38 @@
+{
+  "invoices": [
+    {
+      "invoice": "A",
+      "cents": 90
+    },
+    {
+      "invoice": "B",
+      "cents": 30
+    },
+    {
+      "invoice": "C",
+      "cents": 20
+    },
+    {
+      "invoice": "D",
+      "cents": 10
+    }
+  ],
+  "payments": [
+    {
+      "invoice": "A",
+      "cents": 30
+    },
+    {
+      "invoice": "A",
+      "cents": 20
+    },
+    {
+      "invoice": "B",
+      "cents": 40
+    },
+    {
+      "invoice": "D",
+      "cents": 10
+    }
+  ]
+}

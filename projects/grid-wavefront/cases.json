@@ -1,0 +1,48 @@
+[
+  {
+    "name": "two docks and a wall",
+    "input": {
+      "grid": [
+        "D..",
+        ".#D"
+      ]
+    },
+    "expected": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        null,
+        0
+      ]
+    ]
+  },
+  {
+    "name": "inaccessible",
+    "input": {
+      "grid": [
+        "D#."
+      ]
+    },
+    "expected": [
+      [
+        0,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "name": "ragged",
+    "input": {
+      "grid": [
+        "D.",
+        "#"
+      ]
+    },
+    "error": "invalid"
+  }
+]

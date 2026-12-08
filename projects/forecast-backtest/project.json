@@ -1,0 +1,12 @@
+{
+  "id": "forecast-backtest",
+  "title": "Rolling-Origin Forecast Evaluator",
+  "bullet": "Evaluates a moving-average forecast using only preceding observations at each prediction step.",
+  "tags": [
+    "Python",
+    "forecasting",
+    "time series",
+    "backtesting"
+  ],
+  "category": "Media, geometry and model evaluation"
+}

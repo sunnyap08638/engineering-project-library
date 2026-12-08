@@ -1,0 +1,9 @@
+{
+  "children": {
+    "record": "TEXT",
+    "parent": "TEXT"
+  },
+  "parents": {
+    "parent": "TEXT"
+  }
+}

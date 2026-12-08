@@ -1,0 +1,12 @@
+{
+  "id": "attribution-touch",
+  "title": "Conversion Touch Attribution",
+  "bullet": "Links each conversion to its most recent eligible channel touch within a lookback window.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "marketing analytics",
+    "attribution"
+  ],
+  "category": "Data engineering and product analytics"
+}

@@ -1,0 +1,24 @@
+{
+  "events": [
+    {
+      "queue": "a",
+      "t": 2,
+      "delta": -1
+    },
+    {
+      "queue": "a",
+      "t": 1,
+      "delta": 3
+    },
+    {
+      "queue": "a",
+      "t": 1,
+      "delta": 1
+    },
+    {
+      "queue": "a",
+      "t": 3,
+      "delta": 2
+    }
+  ]
+}

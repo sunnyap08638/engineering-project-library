@@ -1,0 +1,12 @@
+{
+  "id": "fulfillment-split",
+  "title": "Split Shipment Tracker",
+  "bullet": "Finds open order lines by reconciling ordered units with quantities shipped across multiple dispatches.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "fulfillment",
+    "order management"
+  ],
+  "category": "Commerce and accounting"
+}

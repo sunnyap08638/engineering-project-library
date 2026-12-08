@@ -1,0 +1,24 @@
+{
+  "activity": [
+    {
+      "account": "A",
+      "week": 1
+    },
+    {
+      "account": "A",
+      "week": 2
+    },
+    {
+      "account": "A",
+      "week": 2
+    },
+    {
+      "account": "A",
+      "week": 4
+    },
+    {
+      "account": "B",
+      "week": 9
+    }
+  ]
+}

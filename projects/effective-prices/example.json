@@ -1,0 +1,31 @@
+{
+  "orders": [
+    {
+      "line": "A",
+      "sku": "pen",
+      "day": 5
+    },
+    {
+      "line": "B",
+      "sku": "pen",
+      "day": 1
+    },
+    {
+      "line": "C",
+      "sku": "pen",
+      "day": 7
+    }
+  ],
+  "prices": [
+    {
+      "sku": "pen",
+      "day": 2,
+      "cents": 9
+    },
+    {
+      "sku": "pen",
+      "day": 7,
+      "cents": 12
+    }
+  ]
+}

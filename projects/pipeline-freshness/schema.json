@@ -1,0 +1,12 @@
+{
+  "datasets": {
+    "dataset": "TEXT",
+    "as_of": "INTEGER",
+    "max_age": "INTEGER"
+  },
+  "runs": {
+    "dataset": "TEXT",
+    "t": "INTEGER",
+    "outcome": "TEXT"
+  }
+}

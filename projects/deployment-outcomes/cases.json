@@ -1,0 +1,95 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "deploys": [
+        {
+          "service": "api",
+          "outcome": "failed",
+          "minutes": 8
+        },
+        {
+          "service": "api",
+          "outcome": "ok",
+          "minutes": 4
+        },
+        {
+          "service": "db",
+          "outcome": "failed",
+          "minutes": 2
+        }
+      ]
+    },
+    "expected": [
+      {
+        "service": "api",
+        "attempts": 2,
+        "failure_pct": 50,
+        "success_minutes": 4
+      },
+      {
+        "service": "db",
+        "attempts": 1,
+        "failure_pct": 100,
+        "success_minutes": null
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "deploys": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "deploys": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "deploys": [
+        {
+          "service": "db",
+          "outcome": "failed",
+          "minutes": 2
+        },
+        {
+          "service": "api",
+          "outcome": "ok",
+          "minutes": 4
+        },
+        {
+          "service": "api",
+          "outcome": "failed",
+          "minutes": 8
+        }
+      ]
+    },
+    "expected": [
+      {
+        "service": "api",
+        "attempts": 2,
+        "failure_pct": 50,
+        "success_minutes": 4
+      },
+      {
+        "service": "db",
+        "attempts": 1,
+        "failure_pct": 100,
+        "success_minutes": null
+      }
+    ]
+  }
+]

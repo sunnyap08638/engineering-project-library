@@ -1,0 +1,42 @@
+{
+  "services": [
+    {
+      "service": "A",
+      "active": 1
+    },
+    {
+      "service": "B",
+      "active": 1
+    },
+    {
+      "service": "C",
+      "active": 1
+    },
+    {
+      "service": "D",
+      "active": 0
+    }
+  ],
+  "owners": [
+    {
+      "service": "A",
+      "owner": "x",
+      "role": "primary"
+    },
+    {
+      "service": "B",
+      "owner": "x",
+      "role": "primary"
+    },
+    {
+      "service": "B",
+      "owner": "y",
+      "role": "primary"
+    },
+    {
+      "service": "C",
+      "owner": "z",
+      "role": "backup"
+    }
+  ]
+}

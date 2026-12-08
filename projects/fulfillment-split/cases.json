@@ -1,0 +1,124 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "lines": [
+        {
+          "line": "A",
+          "ordered": 9
+        },
+        {
+          "line": "B",
+          "ordered": 2
+        },
+        {
+          "line": "C",
+          "ordered": 1
+        }
+      ],
+      "shipments": [
+        {
+          "line": "A",
+          "shipped": 3
+        },
+        {
+          "line": "A",
+          "shipped": 4
+        },
+        {
+          "line": "B",
+          "shipped": 2
+        }
+      ]
+    },
+    "expected": [
+      {
+        "line": "A",
+        "remaining": 2
+      },
+      {
+        "line": "C",
+        "remaining": 1
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "lines": [],
+      "shipments": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "lines": [
+        {}
+      ],
+      "shipments": [
+        {
+          "line": "A",
+          "shipped": 3
+        },
+        {
+          "line": "A",
+          "shipped": 4
+        },
+        {
+          "line": "B",
+          "shipped": 2
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "lines": [
+        {
+          "line": "C",
+          "ordered": 1
+        },
+        {
+          "line": "B",
+          "ordered": 2
+        },
+        {
+          "line": "A",
+          "ordered": 9
+        }
+      ],
+      "shipments": [
+        {
+          "line": "B",
+          "shipped": 2
+        },
+        {
+          "line": "A",
+          "shipped": 4
+        },
+        {
+          "line": "A",
+          "shipped": 3
+        }
+      ]
+    },
+    "expected": [
+      {
+        "line": "A",
+        "remaining": 2
+      },
+      {
+        "line": "C",
+        "remaining": 1
+      }
+    ]
+  }
+]

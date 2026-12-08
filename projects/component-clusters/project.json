@@ -1,0 +1,11 @@
+{
+  "id": "component-clusters",
+  "title": "Connected Component Inventory",
+  "bullet": "Groups a device inventory into connected components, including isolated devices.",
+  "tags": [
+    "Python",
+    "graph traversal",
+    "connected components"
+  ],
+  "category": "Algorithms and optimization"
+}

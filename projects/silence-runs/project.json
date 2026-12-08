@@ -1,0 +1,11 @@
+{
+  "id": "silence-runs",
+  "title": "Silence Interval Detector",
+  "bullet": "Extracts contiguous quiet sample runs meeting a minimum duration and amplitude threshold.",
+  "tags": [
+    "Python",
+    "audio editing",
+    "segmentation"
+  ],
+  "category": "Media, geometry and model evaluation"
+}

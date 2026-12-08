@@ -1,0 +1,60 @@
+[
+  {
+    "name": "same key different body",
+    "input": {
+      "requests": [
+        {
+          "key": "x",
+          "payload": {
+            "a": 1,
+            "b": 2
+          }
+        },
+        {
+          "key": "x",
+          "payload": {
+            "b": 2,
+            "a": 1
+          }
+        },
+        {
+          "key": "x",
+          "payload": {
+            "a": 9
+          }
+        }
+      ]
+    },
+    "expected": [
+      "new",
+      "replay",
+      "conflict"
+    ]
+  },
+  {
+    "name": "identical payload different keys",
+    "input": {
+      "requests": [
+        {
+          "key": "a",
+          "payload": 1
+        },
+        {
+          "key": "b",
+          "payload": 1
+        }
+      ]
+    },
+    "expected": [
+      "new",
+      "new"
+    ]
+  },
+  {
+    "name": "empty",
+    "input": {
+      "requests": []
+    },
+    "expected": []
+  }
+]

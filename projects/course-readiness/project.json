@@ -1,0 +1,12 @@
+{
+  "id": "course-readiness",
+  "title": "Course Prerequisite Checker",
+  "bullet": "Finds courses a learner has yet to complete for which all direct prerequisites are satisfied.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "education technology",
+    "relational division"
+  ],
+  "category": "Operations and customer analytics"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "snapshot-diff",
+  "title": "Snapshot Change Capture",
+  "bullet": "Classifies inserted, deleted and modified keys between two dataset snapshots.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "change data capture",
+    "data integration"
+  ],
+  "category": "Data engineering and product analytics"
+}

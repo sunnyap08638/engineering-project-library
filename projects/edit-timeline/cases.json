@@ -1,0 +1,60 @@
+[
+  {
+    "name": "concatenated clips",
+    "input": {
+      "fps": 24,
+      "clips": [
+        [
+          "A",
+          12,
+          36
+        ],
+        [
+          "B",
+          0,
+          5
+        ]
+      ]
+    },
+    "expected": {
+      "frames": 29,
+      "edits": [
+        {
+          "source": "A",
+          "record_in": "00:00:00:00",
+          "record_out": "00:00:01:00"
+        },
+        {
+          "source": "B",
+          "record_in": "00:00:01:00",
+          "record_out": "00:00:01:05"
+        }
+      ]
+    }
+  },
+  {
+    "name": "empty reel",
+    "input": {
+      "fps": 30,
+      "clips": []
+    },
+    "expected": {
+      "frames": 0,
+      "edits": []
+    }
+  },
+  {
+    "name": "zero clip",
+    "input": {
+      "fps": 24,
+      "clips": [
+        [
+          "A",
+          2,
+          2
+        ]
+      ]
+    },
+    "error": "range"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "events": {
+    "queue": "TEXT",
+    "t": "INTEGER",
+    "delta": "INTEGER"
+  }
+}

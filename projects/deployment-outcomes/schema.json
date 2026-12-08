@@ -1,0 +1,7 @@
+{
+  "deploys": {
+    "service": "TEXT",
+    "outcome": "TEXT",
+    "minutes": "INTEGER"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "worker-dispatch",
+  "title": "Earliest Available Worker Dispatcher",
+  "bullet": "Schedules arriving tasks on the earliest available worker and measures queue delays.",
+  "tags": [
+    "Python",
+    "job queues",
+    "load balancing"
+  ],
+  "category": "Backend and distributed systems"
+}

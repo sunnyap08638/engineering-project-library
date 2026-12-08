@@ -1,0 +1,12 @@
+{
+  "id": "polyline-reducer",
+  "title": "Map Polyline Simplifier",
+  "bullet": "Simplifies two-dimensional polylines by retaining vertices whose deviation from the endpoint segment exceeds tolerance.",
+  "tags": [
+    "Python",
+    "GIS",
+    "computational geometry",
+    "mapping"
+  ],
+  "category": "Media, geometry and model evaluation"
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "name": "open then recover",
+    "input": {
+      "threshold": 2,
+      "cooldown": 3,
+      "calls": [
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          4,
+          true
+        ],
+        [
+          5,
+          true
+        ]
+      ]
+    },
+    "expected": {
+      "actions": [
+        "called",
+        "called",
+        "skipped",
+        "probe",
+        "called"
+      ],
+      "open_until": null
+    }
+  },
+  {
+    "name": "failed probe",
+    "input": {
+      "threshold": 1,
+      "cooldown": 2,
+      "calls": [
+        [
+          1,
+          false
+        ],
+        [
+          3,
+          false
+        ]
+      ]
+    },
+    "expected": {
+      "actions": [
+        "called",
+        "probe"
+      ],
+      "open_until": 5
+    }
+  },
+  {
+    "name": "invalid",
+    "input": {
+      "threshold": 0,
+      "cooldown": 1,
+      "calls": []
+    },
+    "error": "positive"
+  }
+]

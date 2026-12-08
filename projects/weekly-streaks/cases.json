@@ -1,0 +1,117 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "activity": [
+        {
+          "account": "A",
+          "week": 1
+        },
+        {
+          "account": "A",
+          "week": 2
+        },
+        {
+          "account": "A",
+          "week": 2
+        },
+        {
+          "account": "A",
+          "week": 4
+        },
+        {
+          "account": "B",
+          "week": 9
+        }
+      ]
+    },
+    "expected": [
+      {
+        "account": "A",
+        "first_week": 1,
+        "last_week": 2,
+        "weeks": 2
+      },
+      {
+        "account": "A",
+        "first_week": 4,
+        "last_week": 4,
+        "weeks": 1
+      },
+      {
+        "account": "B",
+        "first_week": 9,
+        "last_week": 9,
+        "weeks": 1
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "activity": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "activity": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "activity": [
+        {
+          "account": "B",
+          "week": 9
+        },
+        {
+          "account": "A",
+          "week": 4
+        },
+        {
+          "account": "A",
+          "week": 2
+        },
+        {
+          "account": "A",
+          "week": 2
+        },
+        {
+          "account": "A",
+          "week": 1
+        }
+      ]
+    },
+    "expected": [
+      {
+        "account": "A",
+        "first_week": 1,
+        "last_week": 2,
+        "weeks": 2
+      },
+      {
+        "account": "A",
+        "first_week": 4,
+        "last_week": 4,
+        "weeks": 1
+      },
+      {
+        "account": "B",
+        "first_week": 9,
+        "last_week": 9,
+        "weeks": 1
+      }
+    ]
+  }
+]

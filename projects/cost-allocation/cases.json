@@ -1,0 +1,131 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "pools": [
+        {
+          "pool": "ops",
+          "cents": 10
+        }
+      ],
+      "usage": [
+        {
+          "pool": "ops",
+          "team": "A",
+          "weight": 1
+        },
+        {
+          "pool": "ops",
+          "team": "B",
+          "weight": 1
+        },
+        {
+          "pool": "ops",
+          "team": "C",
+          "weight": 1
+        }
+      ]
+    },
+    "expected": [
+      {
+        "pool": "ops",
+        "team": "A",
+        "allocated": 4
+      },
+      {
+        "pool": "ops",
+        "team": "B",
+        "allocated": 3
+      },
+      {
+        "pool": "ops",
+        "team": "C",
+        "allocated": 3
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "pools": [],
+      "usage": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "pools": [
+        {}
+      ],
+      "usage": [
+        {
+          "pool": "ops",
+          "team": "A",
+          "weight": 1
+        },
+        {
+          "pool": "ops",
+          "team": "B",
+          "weight": 1
+        },
+        {
+          "pool": "ops",
+          "team": "C",
+          "weight": 1
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "pools": [
+        {
+          "pool": "ops",
+          "cents": 10
+        }
+      ],
+      "usage": [
+        {
+          "pool": "ops",
+          "team": "C",
+          "weight": 1
+        },
+        {
+          "pool": "ops",
+          "team": "B",
+          "weight": 1
+        },
+        {
+          "pool": "ops",
+          "team": "A",
+          "weight": 1
+        }
+      ]
+    },
+    "expected": [
+      {
+        "pool": "ops",
+        "team": "A",
+        "allocated": 4
+      },
+      {
+        "pool": "ops",
+        "team": "B",
+        "allocated": 3
+      },
+      {
+        "pool": "ops",
+        "team": "C",
+        "allocated": 3
+      }
+    ]
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "name": "partial last block",
+    "input": {
+      "window": 2,
+      "samples": [
+        -2,
+        2,
+        3
+      ]
+    },
+    "expected": [
+      {
+        "start": 0,
+        "min": -2,
+        "max": 2,
+        "rms": 2
+      },
+      {
+        "start": 2,
+        "min": 3,
+        "max": 3,
+        "rms": 3
+      }
+    ]
+  },
+  {
+    "name": "silence",
+    "input": {
+      "window": 1,
+      "samples": [
+        0
+      ]
+    },
+    "expected": [
+      {
+        "start": 0,
+        "min": 0,
+        "max": 0,
+        "rms": 0
+      }
+    ]
+  },
+  {
+    "name": "zero window",
+    "input": {
+      "window": 0,
+      "samples": []
+    },
+    "error": "positive"
+  }
+]

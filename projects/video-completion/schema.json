@@ -1,0 +1,11 @@
+{
+  "videos": {
+    "video": "TEXT",
+    "duration": "INTEGER"
+  },
+  "events": {
+    "video": "TEXT",
+    "session": "TEXT",
+    "position": "INTEGER"
+  }
+}

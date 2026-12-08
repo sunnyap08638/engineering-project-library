@@ -1,0 +1,3 @@
+{
+  "xml": "<testsuite><testcase name=\"a\"/><testcase name=\"b\"><failure/></testcase><testcase name=\"c\"><skipped/></testcase></testsuite>"
+}

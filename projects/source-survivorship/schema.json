@@ -1,0 +1,9 @@
+{
+  "records": {
+    "entity": "TEXT",
+    "record": "TEXT",
+    "priority": "INTEGER",
+    "t": "INTEGER",
+    "value": "TEXT"
+  }
+}

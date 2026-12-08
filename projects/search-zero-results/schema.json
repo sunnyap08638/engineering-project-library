@@ -1,0 +1,7 @@
+{
+  "searches": {
+    "session": "TEXT",
+    "phrase": "TEXT",
+    "results": "INTEGER"
+  }
+}

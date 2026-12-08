@@ -1,0 +1,29 @@
+{
+  "moves": [
+    {
+      "work_order": "A",
+      "stage": "cut",
+      "t": 0
+    },
+    {
+      "work_order": "A",
+      "stage": "pack",
+      "t": 3
+    },
+    {
+      "work_order": "A",
+      "stage": "done",
+      "t": 7
+    },
+    {
+      "work_order": "B",
+      "stage": "cut",
+      "t": 2
+    },
+    {
+      "work_order": "B",
+      "stage": "done",
+      "t": 8
+    }
+  ]
+}

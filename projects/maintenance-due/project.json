@@ -1,0 +1,12 @@
+{
+  "id": "maintenance-due",
+  "title": "Equipment Service Queue",
+  "bullet": "Builds a maintenance queue from current operating hours and the latest recorded service reading.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "asset management",
+    "preventive maintenance"
+  ],
+  "category": "Manufacturing and logistics"
+}

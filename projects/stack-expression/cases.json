@@ -1,0 +1,46 @@
+[
+  {
+    "name": "exact rational arithmetic",
+    "input": {
+      "tokens": [
+        "3",
+        "4",
+        "/",
+        "1/2",
+        "-"
+      ]
+    },
+    "expected": "1/4"
+  },
+  {
+    "name": "underflow",
+    "input": {
+      "tokens": [
+        "2",
+        "+"
+      ]
+    },
+    "error": "missing operand"
+  },
+  {
+    "name": "extra results",
+    "input": {
+      "tokens": [
+        "1",
+        "2"
+      ]
+    },
+    "error": "one result"
+  },
+  {
+    "name": "divide by zero",
+    "input": {
+      "tokens": [
+        "2",
+        "0",
+        "/"
+      ]
+    },
+    "error": "division by zero"
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "titles": [
+        {
+          "title": "atlas",
+          "available": 1
+        }
+      ],
+      "holds": [
+        {
+          "title": "atlas",
+          "hold": "C",
+          "t": 4
+        },
+        {
+          "title": "atlas",
+          "hold": "B",
+          "t": 2
+        },
+        {
+          "title": "atlas",
+          "hold": "A",
+          "t": 2
+        }
+      ]
+    },
+    "expected": [
+      {
+        "title": "atlas",
+        "hold": "A",
+        "position": 1,
+        "ready": 1
+      },
+      {
+        "title": "atlas",
+        "hold": "B",
+        "position": 2,
+        "ready": 0
+      },
+      {
+        "title": "atlas",
+        "hold": "C",
+        "position": 3,
+        "ready": 0
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "titles": [],
+      "holds": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "titles": [
+        {}
+      ],
+      "holds": [
+        {
+          "title": "atlas",
+          "hold": "C",
+          "t": 4
+        },
+        {
+          "title": "atlas",
+          "hold": "B",
+          "t": 2
+        },
+        {
+          "title": "atlas",
+          "hold": "A",
+          "t": 2
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "titles": [
+        {
+          "title": "atlas",
+          "available": 1
+        }
+      ],
+      "holds": [
+        {
+          "title": "atlas",
+          "hold": "A",
+          "t": 2
+        },
+        {
+          "title": "atlas",
+          "hold": "B",
+          "t": 2
+        },
+        {
+          "title": "atlas",
+          "hold": "C",
+          "t": 4
+        }
+      ]
+    },
+    "expected": [
+      {
+        "title": "atlas",
+        "hold": "A",
+        "position": 1,
+        "ready": 1
+      },
+      {
+        "title": "atlas",
+        "hold": "B",
+        "position": 2,
+        "ready": 0
+      },
+      {
+        "title": "atlas",
+        "hold": "C",
+        "position": 3,
+        "ready": 0
+      }
+    ]
+  }
+]

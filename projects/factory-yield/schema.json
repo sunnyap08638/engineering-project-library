@@ -1,0 +1,8 @@
+{
+  "checks": {
+    "station": "TEXT",
+    "unit": "TEXT",
+    "attempt": "INTEGER",
+    "passed": "INTEGER"
+  }
+}

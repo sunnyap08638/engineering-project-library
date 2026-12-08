@@ -1,0 +1,11 @@
+{
+  "pools": {
+    "pool": "TEXT",
+    "cents": "INTEGER"
+  },
+  "usage": {
+    "pool": "TEXT",
+    "team": "TEXT",
+    "weight": "INTEGER"
+  }
+}

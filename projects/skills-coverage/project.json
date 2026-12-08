@@ -1,0 +1,12 @@
+{
+  "id": "skills-coverage",
+  "title": "Team Skill Coverage Matrix",
+  "bullet": "Compares required skill coverage with a roster of qualified team members and reports staffing gaps.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "workforce planning",
+    "training"
+  ],
+  "category": "Operations and customer analytics"
+}

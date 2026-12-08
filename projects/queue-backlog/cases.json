@@ -1,0 +1,117 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "events": [
+        {
+          "queue": "a",
+          "t": 2,
+          "delta": -1
+        },
+        {
+          "queue": "a",
+          "t": 1,
+          "delta": 3
+        },
+        {
+          "queue": "a",
+          "t": 1,
+          "delta": 1
+        },
+        {
+          "queue": "a",
+          "t": 3,
+          "delta": 2
+        }
+      ]
+    },
+    "expected": [
+      {
+        "queue": "a",
+        "t": 1,
+        "depth": 4,
+        "peak": 4
+      },
+      {
+        "queue": "a",
+        "t": 2,
+        "depth": 3,
+        "peak": 4
+      },
+      {
+        "queue": "a",
+        "t": 3,
+        "depth": 5,
+        "peak": 5
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "events": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "events": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "events": [
+        {
+          "queue": "a",
+          "t": 3,
+          "delta": 2
+        },
+        {
+          "queue": "a",
+          "t": 1,
+          "delta": 1
+        },
+        {
+          "queue": "a",
+          "t": 1,
+          "delta": 3
+        },
+        {
+          "queue": "a",
+          "t": 2,
+          "delta": -1
+        }
+      ]
+    },
+    "expected": [
+      {
+        "queue": "a",
+        "t": 1,
+        "depth": 4,
+        "peak": 4
+      },
+      {
+        "queue": "a",
+        "t": 2,
+        "depth": 3,
+        "peak": 4
+      },
+      {
+        "queue": "a",
+        "t": 3,
+        "depth": 5,
+        "peak": 5
+      }
+    ]
+  }
+]

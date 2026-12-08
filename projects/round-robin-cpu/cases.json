@@ -1,0 +1,60 @@
+[
+  {
+    "name": "preemption",
+    "input": {
+      "quantum": 2,
+      "tasks": [
+        [
+          "A",
+          3
+        ],
+        [
+          "B",
+          2
+        ]
+      ]
+    },
+    "expected": {
+      "slices": [
+        [
+          "A",
+          0,
+          2
+        ],
+        [
+          "B",
+          2,
+          4
+        ],
+        [
+          "A",
+          4,
+          5
+        ]
+      ],
+      "waiting": {
+        "B": 2,
+        "A": 2
+      }
+    }
+  },
+  {
+    "name": "idle",
+    "input": {
+      "quantum": 2,
+      "tasks": []
+    },
+    "expected": {
+      "slices": [],
+      "waiting": {}
+    }
+  },
+  {
+    "name": "bad quantum",
+    "input": {
+      "quantum": 0,
+      "tasks": []
+    },
+    "error": "positive"
+  }
+]

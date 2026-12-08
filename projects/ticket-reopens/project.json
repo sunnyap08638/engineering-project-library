@@ -1,0 +1,12 @@
+{
+  "id": "ticket-reopens",
+  "title": "Ticket Reopen Counter",
+  "bullet": "Counts actual closed-to-open transitions while ignoring repeated status snapshots.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "customer operations",
+    "ticket lifecycle"
+  ],
+  "category": "Operations and customer analytics"
+}

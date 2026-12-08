@@ -1,0 +1,7 @@
+{
+  "updates": {
+    "ticket": "TEXT",
+    "t": "INTEGER",
+    "status": "TEXT"
+  }
+}

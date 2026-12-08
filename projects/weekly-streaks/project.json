@@ -1,0 +1,12 @@
+{
+  "id": "weekly-streaks",
+  "title": "Activity Streak Finder",
+  "bullet": "Identifies uninterrupted runs of active weeks for each account.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "engagement",
+    "gaps and islands"
+  ],
+  "category": "Data engineering and product analytics"
+}

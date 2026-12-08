@@ -1,0 +1,12 @@
+{
+  "id": "budget-variance",
+  "title": "Department Budget Variance",
+  "bullet": "Compares departmental budgets with actual spending and includes departments present in only one ledger.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "budgeting",
+    "variance analysis"
+  ],
+  "category": "Commerce and accounting"
+}

@@ -1,0 +1,11 @@
+{
+  "titles": {
+    "title": "TEXT",
+    "available": "INTEGER"
+  },
+  "holds": {
+    "title": "TEXT",
+    "hold": "TEXT",
+    "t": "INTEGER"
+  }
+}

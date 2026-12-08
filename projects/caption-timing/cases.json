@@ -1,0 +1,61 @@
+[
+  {
+    "name": "overlap and fast cue",
+    "input": {
+      "max_chars_per_second": 4,
+      "cues": [
+        [
+          0,
+          1000,
+          "Hi"
+        ],
+        [
+          900,
+          1900,
+          "Hello!"
+        ],
+        [
+          2000,
+          2000,
+          "x"
+        ]
+      ]
+    },
+    "expected": [
+      [
+        2,
+        "overlap"
+      ],
+      [
+        2,
+        "fast"
+      ],
+      [
+        3,
+        "invalid duration"
+      ]
+    ]
+  },
+  {
+    "name": "at threshold",
+    "input": {
+      "max_chars_per_second": 2,
+      "cues": [
+        [
+          0,
+          1000,
+          "a b"
+        ]
+      ]
+    },
+    "expected": []
+  },
+  {
+    "name": "invalid speed",
+    "input": {
+      "max_chars_per_second": 0,
+      "cues": []
+    },
+    "error": "positive"
+  }
+]

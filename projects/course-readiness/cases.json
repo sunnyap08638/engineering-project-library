@@ -1,0 +1,156 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "learners": [
+        {
+          "learner": "x"
+        }
+      ],
+      "courses": [
+        {
+          "course": "A"
+        },
+        {
+          "course": "B"
+        },
+        {
+          "course": "C"
+        },
+        {
+          "course": "D"
+        }
+      ],
+      "requires": [
+        {
+          "course": "B",
+          "prereq": "A"
+        },
+        {
+          "course": "C",
+          "prereq": "B"
+        }
+      ],
+      "passed": [
+        {
+          "learner": "x",
+          "course": "A"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "learner": "x",
+        "course": "B"
+      },
+      {
+        "learner": "x",
+        "course": "D"
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "learners": [],
+      "courses": [],
+      "requires": [],
+      "passed": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "learners": [
+        {}
+      ],
+      "courses": [
+        {
+          "course": "A"
+        },
+        {
+          "course": "B"
+        },
+        {
+          "course": "C"
+        },
+        {
+          "course": "D"
+        }
+      ],
+      "requires": [
+        {
+          "course": "B",
+          "prereq": "A"
+        },
+        {
+          "course": "C",
+          "prereq": "B"
+        }
+      ],
+      "passed": [
+        {
+          "learner": "x",
+          "course": "A"
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "learners": [
+        {
+          "learner": "x"
+        }
+      ],
+      "courses": [
+        {
+          "course": "D"
+        },
+        {
+          "course": "C"
+        },
+        {
+          "course": "B"
+        },
+        {
+          "course": "A"
+        }
+      ],
+      "requires": [
+        {
+          "course": "C",
+          "prereq": "B"
+        },
+        {
+          "course": "B",
+          "prereq": "A"
+        }
+      ],
+      "passed": [
+        {
+          "learner": "x",
+          "course": "A"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "learner": "x",
+        "course": "B"
+      },
+      {
+        "learner": "x",
+        "course": "D"
+      }
+    ]
+  }
+]

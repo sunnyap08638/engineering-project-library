@@ -1,0 +1,11 @@
+{
+  "id": "line-coverage",
+  "title": "Executable Line Coverage Merger",
+  "bullet": "Merges executed lines across test shards and lists uncovered executable lines per file.",
+  "tags": [
+    "Python",
+    "code coverage",
+    "software testing"
+  ],
+  "category": "Developer tools and data formats"
+}

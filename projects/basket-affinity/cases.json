@@ -1,0 +1,119 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "items": [
+        {
+          "basket": "1",
+          "sku": "A"
+        },
+        {
+          "basket": "1",
+          "sku": "A"
+        },
+        {
+          "basket": "1",
+          "sku": "B"
+        },
+        {
+          "basket": "1",
+          "sku": "C"
+        },
+        {
+          "basket": "2",
+          "sku": "A"
+        },
+        {
+          "basket": "2",
+          "sku": "B"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "first": "A",
+        "second": "B",
+        "baskets": 2
+      },
+      {
+        "first": "A",
+        "second": "C",
+        "baskets": 1
+      },
+      {
+        "first": "B",
+        "second": "C",
+        "baskets": 1
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "items": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "items": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "items": [
+        {
+          "basket": "2",
+          "sku": "B"
+        },
+        {
+          "basket": "2",
+          "sku": "A"
+        },
+        {
+          "basket": "1",
+          "sku": "C"
+        },
+        {
+          "basket": "1",
+          "sku": "B"
+        },
+        {
+          "basket": "1",
+          "sku": "A"
+        },
+        {
+          "basket": "1",
+          "sku": "A"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "first": "A",
+        "second": "B",
+        "baskets": 2
+      },
+      {
+        "first": "A",
+        "second": "C",
+        "baskets": 1
+      },
+      {
+        "first": "B",
+        "second": "C",
+        "baskets": 1
+      }
+    ]
+  }
+]

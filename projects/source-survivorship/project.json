@@ -1,0 +1,12 @@
+{
+  "id": "source-survivorship",
+  "title": "Record Survivorship Resolver",
+  "bullet": "Selects a canonical record per entity using source priority, recency and a stable record identifier.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "master data management",
+    "deduplication"
+  ],
+  "category": "Data engineering and product analytics"
+}

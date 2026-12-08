@@ -1,0 +1,7 @@
+{
+  "events": {
+    "session": "TEXT",
+    "stage": "TEXT",
+    "t": "INTEGER"
+  }
+}

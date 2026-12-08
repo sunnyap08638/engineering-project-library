@@ -1,0 +1,54 @@
+[
+  {
+    "name": "invalid amount and missing identifier",
+    "input": {
+      "columns": [
+        {
+          "name": "name",
+          "required": true,
+          "type": "text"
+        },
+        {
+          "name": "qty",
+          "required": true,
+          "type": "integer"
+        }
+      ],
+      "csv": "name,qty\n\"A,B\",2\nwidget,no\n,5\n"
+    },
+    "expected": [
+      [
+        2,
+        "qty",
+        "integer"
+      ],
+      [
+        3,
+        "name",
+        "missing"
+      ]
+    ]
+  },
+  {
+    "name": "empty table",
+    "input": {
+      "columns": [
+        {
+          "name": "v",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "csv": "v\n"
+    },
+    "expected": []
+  },
+  {
+    "name": "unexpected header",
+    "input": {
+      "columns": [],
+      "csv": "nope\n"
+    },
+    "error": "header"
+  }
+]

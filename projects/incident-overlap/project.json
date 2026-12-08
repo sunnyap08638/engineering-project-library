@@ -1,0 +1,12 @@
+{
+  "id": "incident-overlap",
+  "title": "Incident Overlap Finder",
+  "bullet": "Finds incidents affecting the same service simultaneously and calculates overlap duration.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "incident management",
+    "interval joins"
+  ],
+  "category": "Reliability and infrastructure"
+}

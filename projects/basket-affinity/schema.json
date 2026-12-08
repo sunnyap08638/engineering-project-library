@@ -1,0 +1,6 @@
+{
+  "items": {
+    "basket": "TEXT",
+    "sku": "TEXT"
+  }
+}

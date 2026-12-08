@@ -1,0 +1,153 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "datasets": [
+        {
+          "dataset": "A",
+          "as_of": 20,
+          "max_age": 5
+        },
+        {
+          "dataset": "B",
+          "as_of": 20,
+          "max_age": 5
+        },
+        {
+          "dataset": "C",
+          "as_of": 20,
+          "max_age": 5
+        }
+      ],
+      "runs": [
+        {
+          "dataset": "A",
+          "t": 14,
+          "outcome": "ok"
+        },
+        {
+          "dataset": "A",
+          "t": 20,
+          "outcome": "failed"
+        },
+        {
+          "dataset": "B",
+          "t": 15,
+          "outcome": "ok"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "dataset": "A",
+        "age": 6,
+        "status": "stale"
+      },
+      {
+        "dataset": "B",
+        "age": 5,
+        "status": "fresh"
+      },
+      {
+        "dataset": "C",
+        "age": null,
+        "status": "missing"
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "datasets": [],
+      "runs": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "datasets": [
+        {}
+      ],
+      "runs": [
+        {
+          "dataset": "A",
+          "t": 14,
+          "outcome": "ok"
+        },
+        {
+          "dataset": "A",
+          "t": 20,
+          "outcome": "failed"
+        },
+        {
+          "dataset": "B",
+          "t": 15,
+          "outcome": "ok"
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "datasets": [
+        {
+          "dataset": "C",
+          "as_of": 20,
+          "max_age": 5
+        },
+        {
+          "dataset": "B",
+          "as_of": 20,
+          "max_age": 5
+        },
+        {
+          "dataset": "A",
+          "as_of": 20,
+          "max_age": 5
+        }
+      ],
+      "runs": [
+        {
+          "dataset": "B",
+          "t": 15,
+          "outcome": "ok"
+        },
+        {
+          "dataset": "A",
+          "t": 20,
+          "outcome": "failed"
+        },
+        {
+          "dataset": "A",
+          "t": 14,
+          "outcome": "ok"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "dataset": "A",
+        "age": 6,
+        "status": "stale"
+      },
+      {
+        "dataset": "B",
+        "age": 5,
+        "status": "fresh"
+      },
+      {
+        "dataset": "C",
+        "age": null,
+        "status": "missing"
+      }
+    ]
+  }
+]

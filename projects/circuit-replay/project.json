@@ -1,0 +1,11 @@
+{
+  "id": "circuit-replay",
+  "title": "Circuit Breaker Replay",
+  "bullet": "Replays a service failure trace through closed, open and half-open circuit states.",
+  "tags": [
+    "Python",
+    "fault tolerance",
+    "circuit breakers"
+  ],
+  "category": "Backend and distributed systems"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "warehouse-transfers",
+  "title": "Warehouse Transfer Balancer",
+  "bullet": "Balances inter-warehouse transfers and reports net quantity changes by site and SKU.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "warehouse management",
+    "stock transfers"
+  ],
+  "category": "Manufacturing and logistics"
+}

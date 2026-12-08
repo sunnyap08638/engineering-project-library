@@ -1,0 +1,144 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "requirements": [
+        {
+          "skill": "CAD",
+          "minimum": 2
+        },
+        {
+          "skill": "SQL",
+          "minimum": 1
+        },
+        {
+          "skill": "QA",
+          "minimum": 1
+        }
+      ],
+      "roster": [
+        {
+          "person": "A",
+          "skill": "CAD"
+        },
+        {
+          "person": "A",
+          "skill": "CAD"
+        },
+        {
+          "person": "B",
+          "skill": "SQL"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "skill": "CAD",
+        "minimum": 2,
+        "covered": 1,
+        "gap": 1
+      },
+      {
+        "skill": "QA",
+        "minimum": 1,
+        "covered": 0,
+        "gap": 1
+      },
+      {
+        "skill": "SQL",
+        "minimum": 1,
+        "covered": 1,
+        "gap": 0
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "requirements": [],
+      "roster": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "requirements": [
+        {}
+      ],
+      "roster": [
+        {
+          "person": "A",
+          "skill": "CAD"
+        },
+        {
+          "person": "A",
+          "skill": "CAD"
+        },
+        {
+          "person": "B",
+          "skill": "SQL"
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "requirements": [
+        {
+          "skill": "QA",
+          "minimum": 1
+        },
+        {
+          "skill": "SQL",
+          "minimum": 1
+        },
+        {
+          "skill": "CAD",
+          "minimum": 2
+        }
+      ],
+      "roster": [
+        {
+          "person": "B",
+          "skill": "SQL"
+        },
+        {
+          "person": "A",
+          "skill": "CAD"
+        },
+        {
+          "person": "A",
+          "skill": "CAD"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "skill": "CAD",
+        "minimum": 2,
+        "covered": 1,
+        "gap": 1
+      },
+      {
+        "skill": "QA",
+        "minimum": 1,
+        "covered": 0,
+        "gap": 1
+      },
+      {
+        "skill": "SQL",
+        "minimum": 1,
+        "covered": 1,
+        "gap": 0
+      }
+    ]
+  }
+]

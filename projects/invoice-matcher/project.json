@@ -1,0 +1,12 @@
+{
+  "id": "invoice-matcher",
+  "title": "Invoice Payment Reconciliation",
+  "bullet": "Reconciles invoice totals with partial payments and reports unpaid or overpaid balances in cents.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "accounts receivable",
+    "reconciliation"
+  ],
+  "category": "Commerce and accounting"
+}

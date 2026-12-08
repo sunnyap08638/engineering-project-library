@@ -1,0 +1,7 @@
+{
+  "snapshots": {
+    "volume": "TEXT",
+    "day": "INTEGER",
+    "used": "INTEGER"
+  }
+}

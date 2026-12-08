@@ -1,0 +1,142 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "conversions": [
+        {
+          "conversion": "C1",
+          "visitor": "v",
+          "t": 12,
+          "lookback": 4
+        },
+        {
+          "conversion": "C2",
+          "visitor": "q",
+          "t": 10,
+          "lookback": 2
+        }
+      ],
+      "touches": [
+        {
+          "id": "T1",
+          "visitor": "v",
+          "t": 7,
+          "channel": "old"
+        },
+        {
+          "id": "T2",
+          "visitor": "v",
+          "t": 10,
+          "channel": "email"
+        },
+        {
+          "id": "T3",
+          "visitor": "v",
+          "t": 13,
+          "channel": "future"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "conversion": "C1",
+        "channel": "email"
+      },
+      {
+        "conversion": "C2",
+        "channel": null
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "conversions": [],
+      "touches": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "conversions": [
+        {}
+      ],
+      "touches": [
+        {
+          "id": "T1",
+          "visitor": "v",
+          "t": 7,
+          "channel": "old"
+        },
+        {
+          "id": "T2",
+          "visitor": "v",
+          "t": 10,
+          "channel": "email"
+        },
+        {
+          "id": "T3",
+          "visitor": "v",
+          "t": 13,
+          "channel": "future"
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "conversions": [
+        {
+          "conversion": "C2",
+          "visitor": "q",
+          "t": 10,
+          "lookback": 2
+        },
+        {
+          "conversion": "C1",
+          "visitor": "v",
+          "t": 12,
+          "lookback": 4
+        }
+      ],
+      "touches": [
+        {
+          "id": "T3",
+          "visitor": "v",
+          "t": 13,
+          "channel": "future"
+        },
+        {
+          "id": "T2",
+          "visitor": "v",
+          "t": 10,
+          "channel": "email"
+        },
+        {
+          "id": "T1",
+          "visitor": "v",
+          "t": 7,
+          "channel": "old"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "conversion": "C1",
+        "channel": "email"
+      },
+      {
+        "conversion": "C2",
+        "channel": null
+      }
+    ]
+  }
+]

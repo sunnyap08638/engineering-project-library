@@ -1,0 +1,34 @@
+{
+  "events": [
+    {
+      "session": "A",
+      "stage": "view",
+      "t": 1
+    },
+    {
+      "session": "A",
+      "stage": "cart",
+      "t": 3
+    },
+    {
+      "session": "A",
+      "stage": "pay",
+      "t": 5
+    },
+    {
+      "session": "B",
+      "stage": "pay",
+      "t": 1
+    },
+    {
+      "session": "B",
+      "stage": "view",
+      "t": 3
+    },
+    {
+      "session": "C",
+      "stage": "cart",
+      "t": 0
+    }
+  ]
+}

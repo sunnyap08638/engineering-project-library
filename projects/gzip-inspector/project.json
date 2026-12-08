@@ -1,0 +1,11 @@
+{
+  "id": "gzip-inspector",
+  "title": "Compression Budget Comparator",
+  "bullet": "Compares UTF-8 payload sizes with reproducible gzip output and tests a caller-supplied byte budget.",
+  "tags": [
+    "Python",
+    "compression",
+    "web performance"
+  ],
+  "category": "Developer tools and data formats"
+}

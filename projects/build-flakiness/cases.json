@@ -1,0 +1,91 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "runs": [
+        {
+          "build": "1",
+          "testcase": "cart",
+          "outcome": "fail"
+        },
+        {
+          "build": "1",
+          "testcase": "cart",
+          "outcome": "pass"
+        },
+        {
+          "build": "1",
+          "testcase": "pay",
+          "outcome": "fail"
+        },
+        {
+          "build": "2",
+          "testcase": "pay",
+          "outcome": "pass"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "build": "1",
+        "testcase": "cart",
+        "attempts": 2
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "runs": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "runs": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "runs": [
+        {
+          "build": "2",
+          "testcase": "pay",
+          "outcome": "pass"
+        },
+        {
+          "build": "1",
+          "testcase": "pay",
+          "outcome": "fail"
+        },
+        {
+          "build": "1",
+          "testcase": "cart",
+          "outcome": "pass"
+        },
+        {
+          "build": "1",
+          "testcase": "cart",
+          "outcome": "fail"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "build": "1",
+        "testcase": "cart",
+        "attempts": 2
+      }
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "id": "deployment-outcomes",
+  "title": "Deployment Outcome Metrics",
+  "bullet": "Computes deployment counts, failure rates and average successful deployment durations per service.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "release engineering",
+    "deployment metrics"
+  ],
+  "category": "Reliability and infrastructure"
+}

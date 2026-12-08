@@ -1,0 +1,24 @@
+{
+  "events": [
+    {
+      "stream": "a",
+      "seq": 5
+    },
+    {
+      "stream": "a",
+      "seq": 5
+    },
+    {
+      "stream": "a",
+      "seq": 9
+    },
+    {
+      "stream": "a",
+      "seq": 10
+    },
+    {
+      "stream": "b",
+      "seq": 20
+    }
+  ]
+}

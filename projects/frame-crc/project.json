@@ -1,0 +1,12 @@
+{
+  "id": "frame-crc",
+  "title": "Telemetry Frame Checksum Reader",
+  "bullet": "Checks the declared payload size and CRC-32 of hex-encoded telemetry frames.",
+  "tags": [
+    "Python",
+    "embedded systems",
+    "CRC",
+    "binary protocols"
+  ],
+  "category": "Applied computing and embedded systems"
+}

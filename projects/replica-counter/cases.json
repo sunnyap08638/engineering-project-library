@@ -1,0 +1,47 @@
+[
+  {
+    "name": "duplicate and stale snapshots",
+    "input": {
+      "snapshots": [
+        {
+          "a": 3
+        },
+        {
+          "a": 1,
+          "b": 4
+        },
+        {
+          "a": 3
+        }
+      ]
+    },
+    "expected": {
+      "components": {
+        "a": 3,
+        "b": 4
+      },
+      "value": 7
+    }
+  },
+  {
+    "name": "empty",
+    "input": {
+      "snapshots": []
+    },
+    "expected": {
+      "components": {},
+      "value": 0
+    }
+  },
+  {
+    "name": "decrement",
+    "input": {
+      "snapshots": [
+        {
+          "x": -1
+        }
+      ]
+    },
+    "error": "component"
+  }
+]

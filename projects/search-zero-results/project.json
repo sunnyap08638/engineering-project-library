@@ -1,0 +1,12 @@
+{
+  "id": "search-zero-results",
+  "title": "Search Coverage Audit",
+  "bullet": "Ranks normalized search phrases by zero-result frequency and reports the number of affected sessions.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "search analytics",
+    "information retrieval"
+  ],
+  "category": "Operations and customer analytics"
+}

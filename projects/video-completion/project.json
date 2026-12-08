@@ -1,0 +1,12 @@
+{
+  "id": "video-completion",
+  "title": "Video Completion Distribution",
+  "bullet": "Classifies playback sessions by the fraction of video duration reached and counts completions.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "video analytics",
+    "audience retention"
+  ],
+  "category": "Operations and customer analytics"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "idempotency-replay",
+  "title": "Idempotent Request Ledger",
+  "bullet": "Classifies retried API requests as new, replayed or conflicting using a canonical JSON payload fingerprint.",
+  "tags": [
+    "Python",
+    "idempotency",
+    "API design"
+  ],
+  "category": "Backend and distributed systems"
+}

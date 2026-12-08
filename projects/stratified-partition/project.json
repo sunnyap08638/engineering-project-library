@@ -1,0 +1,11 @@
+{
+  "id": "stratified-partition",
+  "title": "Deterministic Stratified Splitter",
+  "bullet": "Creates reproducible per-class train and test partitions using stable item hashes.",
+  "tags": [
+    "Python",
+    "machine learning",
+    "stratified sampling"
+  ],
+  "category": "Applied computing and embedded systems"
+}

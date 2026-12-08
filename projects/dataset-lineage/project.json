@@ -1,0 +1,12 @@
+{
+  "id": "dataset-lineage",
+  "title": "Upstream Dataset Lineage",
+  "bullet": "Traces direct and transitive upstream dependencies for requested datasets.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "data lineage",
+    "recursive queries"
+  ],
+  "category": "Data engineering and product analytics"
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "name": "isolated inventory",
+    "input": {
+      "nodes": [
+        "x",
+        "b",
+        "a",
+        "c"
+      ],
+      "links": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c"
+        ]
+      ]
+    },
+    "expected": [
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      [
+        "x"
+      ]
+    ]
+  },
+  {
+    "name": "empty",
+    "input": {
+      "nodes": [],
+      "links": []
+    },
+    "expected": []
+  },
+  {
+    "name": "unknown endpoint",
+    "input": {
+      "nodes": [
+        "a"
+      ],
+      "links": [
+        [
+          "a",
+          "b"
+        ]
+      ]
+    },
+    "error": "unknown"
+  }
+]

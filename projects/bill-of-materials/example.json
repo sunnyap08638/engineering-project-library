@@ -1,0 +1,30 @@
+{
+  "orders": [
+    {
+      "assembly": "kit",
+      "qty": 2
+    }
+  ],
+  "components": [
+    {
+      "assembly": "kit",
+      "component": "base",
+      "qty": 2
+    },
+    {
+      "assembly": "base",
+      "component": "bolt",
+      "qty": 3
+    },
+    {
+      "assembly": "kit",
+      "component": "bolt",
+      "qty": 1
+    },
+    {
+      "assembly": "kit",
+      "component": "cap",
+      "qty": 1
+    }
+  ]
+}

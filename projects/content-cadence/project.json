@@ -1,0 +1,12 @@
+{
+  "id": "content-cadence",
+  "title": "Editorial Schedule Adherence",
+  "bullet": "Classifies planned releases by comparing scheduled dates with earliest publication records.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "editorial operations",
+    "content scheduling"
+  ],
+  "category": "Operations and customer analytics"
+}

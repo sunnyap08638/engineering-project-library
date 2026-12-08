@@ -1,0 +1,12 @@
+{
+  "id": "cart-funnel",
+  "title": "Ordered Checkout Funnel",
+  "bullet": "Counts sessions reaching cart and checkout after a recorded product view.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "product analytics",
+    "conversion funnel"
+  ],
+  "category": "Commerce and accounting"
+}

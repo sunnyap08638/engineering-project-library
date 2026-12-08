@@ -1,0 +1,140 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "routes": [
+        {
+          "route": "red",
+          "target": 10
+        }
+      ],
+      "departures": [
+        {
+          "route": "red",
+          "t": 0
+        },
+        {
+          "route": "red",
+          "t": 4
+        },
+        {
+          "route": "red",
+          "t": 14
+        },
+        {
+          "route": "red",
+          "t": 30
+        }
+      ]
+    },
+    "expected": [
+      {
+        "route": "red",
+        "t": 4,
+        "headway": 4,
+        "status": "bunched"
+      },
+      {
+        "route": "red",
+        "t": 14,
+        "headway": 10,
+        "status": "normal"
+      },
+      {
+        "route": "red",
+        "t": 30,
+        "headway": 16,
+        "status": "gap"
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "routes": [],
+      "departures": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "routes": [
+        {}
+      ],
+      "departures": [
+        {
+          "route": "red",
+          "t": 0
+        },
+        {
+          "route": "red",
+          "t": 4
+        },
+        {
+          "route": "red",
+          "t": 14
+        },
+        {
+          "route": "red",
+          "t": 30
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "routes": [
+        {
+          "route": "red",
+          "target": 10
+        }
+      ],
+      "departures": [
+        {
+          "route": "red",
+          "t": 30
+        },
+        {
+          "route": "red",
+          "t": 14
+        },
+        {
+          "route": "red",
+          "t": 4
+        },
+        {
+          "route": "red",
+          "t": 0
+        }
+      ]
+    },
+    "expected": [
+      {
+        "route": "red",
+        "t": 4,
+        "headway": 4,
+        "status": "bunched"
+      },
+      {
+        "route": "red",
+        "t": 14,
+        "headway": 10,
+        "status": "normal"
+      },
+      {
+        "route": "red",
+        "t": 30,
+        "headway": 16,
+        "status": "gap"
+      }
+    ]
+  }
+]

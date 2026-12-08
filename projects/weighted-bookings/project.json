@@ -1,0 +1,11 @@
+{
+  "id": "weighted-bookings",
+  "title": "Weighted Booking Optimizer",
+  "bullet": "Finds the highest-value set of nonoverlapping bookings with weighted interval scheduling.",
+  "tags": [
+    "Python",
+    "dynamic programming",
+    "interval scheduling"
+  ],
+  "category": "Algorithms and optimization"
+}

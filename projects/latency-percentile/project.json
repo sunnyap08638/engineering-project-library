@@ -1,0 +1,13 @@
+{
+  "id": "latency-percentile",
+  "title": "Endpoint Latency Percentiles",
+  "bullet": "Calculates nearest-rank p95 and p50 request latency by endpoint using SQL window functions.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "observability",
+    "percentiles",
+    "latency"
+  ],
+  "category": "Reliability and infrastructure"
+}

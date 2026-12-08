@@ -1,0 +1,12 @@
+{
+  "id": "prefix-directory",
+  "title": "Prefix Directory Index",
+  "bullet": "Builds a trie of directory names and returns alphabetical suggestions for a prefix.",
+  "tags": [
+    "Python",
+    "tries",
+    "autocomplete",
+    "search"
+  ],
+  "category": "Algorithms and optimization"
+}

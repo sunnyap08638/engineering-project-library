@@ -1,0 +1,12 @@
+{
+  "id": "sequence-holes",
+  "title": "Event Sequence Gap Audit",
+  "bullet": "Finds missing ranges in partitioned event sequences and reports the number of absent IDs.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "event streaming",
+    "sequence numbers"
+  ],
+  "category": "Data engineering and product analytics"
+}

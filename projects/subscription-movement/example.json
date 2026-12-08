@@ -1,0 +1,29 @@
+{
+  "balances": [
+    {
+      "account": "A",
+      "period": 1,
+      "cents": 10
+    },
+    {
+      "account": "A",
+      "period": 2,
+      "cents": 15
+    },
+    {
+      "account": "A",
+      "period": 3,
+      "cents": 12
+    },
+    {
+      "account": "A",
+      "period": 4,
+      "cents": 12
+    },
+    {
+      "account": "A",
+      "period": 5,
+      "cents": 0
+    }
+  ]
+}

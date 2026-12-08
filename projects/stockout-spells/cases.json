@@ -1,0 +1,127 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "stocks": [
+        {
+          "sku": "A",
+          "day": 1,
+          "units": 0
+        },
+        {
+          "sku": "A",
+          "day": 2,
+          "units": 0
+        },
+        {
+          "sku": "A",
+          "day": 3,
+          "units": 5
+        },
+        {
+          "sku": "A",
+          "day": 4,
+          "units": 0
+        },
+        {
+          "sku": "A",
+          "day": 6,
+          "units": 0
+        }
+      ]
+    },
+    "expected": [
+      {
+        "sku": "A",
+        "start_day": 1,
+        "end_day": 2,
+        "days": 2
+      },
+      {
+        "sku": "A",
+        "start_day": 4,
+        "end_day": 4,
+        "days": 1
+      },
+      {
+        "sku": "A",
+        "start_day": 6,
+        "end_day": 6,
+        "days": 1
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "stocks": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "stocks": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "stocks": [
+        {
+          "sku": "A",
+          "day": 6,
+          "units": 0
+        },
+        {
+          "sku": "A",
+          "day": 4,
+          "units": 0
+        },
+        {
+          "sku": "A",
+          "day": 3,
+          "units": 5
+        },
+        {
+          "sku": "A",
+          "day": 2,
+          "units": 0
+        },
+        {
+          "sku": "A",
+          "day": 1,
+          "units": 0
+        }
+      ]
+    },
+    "expected": [
+      {
+        "sku": "A",
+        "start_day": 1,
+        "end_day": 2,
+        "days": 2
+      },
+      {
+        "sku": "A",
+        "start_day": 4,
+        "end_day": 4,
+        "days": 1
+      },
+      {
+        "sku": "A",
+        "start_day": 6,
+        "end_day": 6,
+        "days": 1
+      }
+    ]
+  }
+]

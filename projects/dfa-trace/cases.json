@@ -1,0 +1,68 @@
+[
+  {
+    "name": "two parity toggles",
+    "input": {
+      "start": "even",
+      "accept": [
+        "even"
+      ],
+      "transitions": {
+        "even": {
+          "1": "odd"
+        },
+        "odd": {
+          "1": "even"
+        }
+      },
+      "symbols": [
+        "1",
+        "1"
+      ]
+    },
+    "expected": {
+      "states": [
+        "even",
+        "odd",
+        "even"
+      ],
+      "accepted": true,
+      "blocked_at": null
+    }
+  },
+  {
+    "name": "undefined symbol",
+    "input": {
+      "start": "q",
+      "accept": [],
+      "transitions": {},
+      "symbols": [
+        "x"
+      ]
+    },
+    "expected": {
+      "states": [
+        "q"
+      ],
+      "accepted": false,
+      "blocked_at": 0
+    }
+  },
+  {
+    "name": "empty input",
+    "input": {
+      "start": "q",
+      "accept": [
+        "q"
+      ],
+      "transitions": {},
+      "symbols": []
+    },
+    "expected": {
+      "states": [
+        "q"
+      ],
+      "accepted": true,
+      "blocked_at": null
+    }
+  }
+]

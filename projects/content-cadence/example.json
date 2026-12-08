@@ -1,0 +1,38 @@
+{
+  "plans": [
+    {
+      "item": "A",
+      "planned": 3
+    },
+    {
+      "item": "B",
+      "planned": 5
+    },
+    {
+      "item": "C",
+      "planned": 6
+    },
+    {
+      "item": "D",
+      "planned": 8
+    }
+  ],
+  "releases": [
+    {
+      "item": "A",
+      "day": 4
+    },
+    {
+      "item": "A",
+      "day": 7
+    },
+    {
+      "item": "B",
+      "day": 4
+    },
+    {
+      "item": "C",
+      "day": 6
+    }
+  ]
+}

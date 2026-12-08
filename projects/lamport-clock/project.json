@@ -1,0 +1,11 @@
+{
+  "id": "lamport-clock",
+  "title": "Distributed Event Clock",
+  "bullet": "Assigns Lamport timestamps to local, send and receive events in a synthetic distributed trace.",
+  "tags": [
+    "Python",
+    "distributed systems",
+    "logical clocks"
+  ],
+  "category": "Backend and distributed systems"
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "name": "replace only shard",
+    "input": {
+      "keys": [
+        "b",
+        "a"
+      ],
+      "before": [
+        "s1"
+      ],
+      "after": [
+        "s2"
+      ]
+    },
+    "expected": [
+      {
+        "key": "a",
+        "from": "s1",
+        "to": "s2"
+      },
+      {
+        "key": "b",
+        "from": "s1",
+        "to": "s2"
+      }
+    ]
+  },
+  {
+    "name": "membership order irrelevant",
+    "input": {
+      "keys": [
+        "a",
+        "b"
+      ],
+      "before": [
+        "s1",
+        "s2"
+      ],
+      "after": [
+        "s2",
+        "s1"
+      ]
+    },
+    "expected": []
+  },
+  {
+    "name": "empty membership",
+    "input": {
+      "keys": [
+        "a"
+      ],
+      "before": [],
+      "after": [
+        "b"
+      ]
+    },
+    "error": "nonempty"
+  }
+]

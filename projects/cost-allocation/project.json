@@ -1,0 +1,12 @@
+{
+  "id": "cost-allocation",
+  "title": "Shared Cost Allocator",
+  "bullet": "Apportions a shared integer-cent cost by usage weight and distributes leftover cents by largest remainder.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "cost accounting",
+    "allocation"
+  ],
+  "category": "Commerce and accounting"
+}

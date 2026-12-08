@@ -1,0 +1,12 @@
+{
+  "id": "library-holds",
+  "title": "Library Hold Queue",
+  "bullet": "Assigns available copies of a title to waiting readers in request order.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "queue management",
+    "library systems"
+  ],
+  "category": "Operations and customer analytics"
+}

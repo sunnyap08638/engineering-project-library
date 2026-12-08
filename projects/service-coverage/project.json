@@ -1,0 +1,12 @@
+{
+  "id": "service-coverage",
+  "title": "Service Ownership Coverage",
+  "bullet": "Audits active service ownership and highlights missing or ambiguous primary assignments.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "service catalog",
+    "on-call"
+  ],
+  "category": "Reliability and infrastructure"
+}

@@ -1,0 +1,7 @@
+{
+  "deliveries": {
+    "vendor": "TEXT",
+    "promised": "INTEGER",
+    "actual": "INTEGER"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "scores": {
+    "learner": "TEXT",
+    "phase": "TEXT",
+    "score": "INTEGER"
+  }
+}

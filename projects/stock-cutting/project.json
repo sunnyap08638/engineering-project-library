@@ -1,0 +1,12 @@
+{
+  "id": "stock-cutting",
+  "title": "Stock Cutting Optimizer",
+  "bullet": "Chooses a maximum-value combination of repeatable cuts for a fixed stock length.",
+  "tags": [
+    "Python",
+    "optimization",
+    "dynamic programming",
+    "materials"
+  ],
+  "category": "Algorithms and optimization"
+}

@@ -1,0 +1,136 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "budgets": [
+        {
+          "dept": "A",
+          "cents": 100
+        },
+        {
+          "dept": "B",
+          "cents": 50
+        }
+      ],
+      "expenses": [
+        {
+          "dept": "A",
+          "cents": 90
+        },
+        {
+          "dept": "A",
+          "cents": 25
+        },
+        {
+          "dept": "C",
+          "cents": 5
+        }
+      ]
+    },
+    "expected": [
+      {
+        "dept": "A",
+        "budget": 100,
+        "spent": 115,
+        "variance": 15
+      },
+      {
+        "dept": "B",
+        "budget": 50,
+        "spent": 0,
+        "variance": -50
+      },
+      {
+        "dept": "C",
+        "budget": 0,
+        "spent": 5,
+        "variance": 5
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "budgets": [],
+      "expenses": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "budgets": [
+        {}
+      ],
+      "expenses": [
+        {
+          "dept": "A",
+          "cents": 90
+        },
+        {
+          "dept": "A",
+          "cents": 25
+        },
+        {
+          "dept": "C",
+          "cents": 5
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "budgets": [
+        {
+          "dept": "B",
+          "cents": 50
+        },
+        {
+          "dept": "A",
+          "cents": 100
+        }
+      ],
+      "expenses": [
+        {
+          "dept": "C",
+          "cents": 5
+        },
+        {
+          "dept": "A",
+          "cents": 25
+        },
+        {
+          "dept": "A",
+          "cents": 90
+        }
+      ]
+    },
+    "expected": [
+      {
+        "dept": "A",
+        "budget": 100,
+        "spent": 115,
+        "variance": 15
+      },
+      {
+        "dept": "B",
+        "budget": 50,
+        "spent": 0,
+        "variance": -50
+      },
+      {
+        "dept": "C",
+        "budget": 0,
+        "spent": 5,
+        "variance": 5
+      }
+    ]
+  }
+]

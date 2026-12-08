@@ -1,0 +1,39 @@
+[
+  {
+    "name": "standard check vector and altered CRC",
+    "input": {
+      "frames": [
+        "0009313233343536373839cbf43926",
+        "0009313233343536373839cbf43927"
+      ]
+    },
+    "expected": [
+      "valid",
+      "checksum mismatch"
+    ]
+  },
+  {
+    "name": "empty payload and truncated",
+    "input": {
+      "frames": [
+        "000000000000",
+        "0001"
+      ]
+    },
+    "expected": [
+      "valid",
+      "length mismatch"
+    ]
+  },
+  {
+    "name": "bad text",
+    "input": {
+      "frames": [
+        "zz"
+      ]
+    },
+    "expected": [
+      "invalid hex"
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "targets": {
+    "dataset": "TEXT"
+  },
+  "edges": {
+    "child": "TEXT",
+    "parent": "TEXT"
+  }
+}

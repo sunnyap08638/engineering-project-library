@@ -1,0 +1,11 @@
+{
+  "id": "token-bucket",
+  "title": "Token Bucket Traffic Simulator",
+  "bullet": "Simulates burst capacity and sustained request admission with a deterministic token bucket.",
+  "tags": [
+    "Python",
+    "rate limiting",
+    "traffic shaping"
+  ],
+  "category": "Backend and distributed systems"
+}

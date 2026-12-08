@@ -1,0 +1,26 @@
+{
+  "routes": [
+    {
+      "route": "red",
+      "target": 10
+    }
+  ],
+  "departures": [
+    {
+      "route": "red",
+      "t": 0
+    },
+    {
+      "route": "red",
+      "t": 4
+    },
+    {
+      "route": "red",
+      "t": 14
+    },
+    {
+      "route": "red",
+      "t": 30
+    }
+  ]
+}

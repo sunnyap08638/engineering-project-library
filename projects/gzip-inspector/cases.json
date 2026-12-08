@@ -1,0 +1,51 @@
+[
+  {
+    "name": "short and repetitive",
+    "input": {
+      "budget_bytes": 40,
+      "assets": {
+        "a": "\u00e9",
+        "b": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+    },
+    "expected": [
+      {
+        "asset": "a",
+        "raw_bytes": 2,
+        "smaller": false,
+        "fits": true
+      },
+      {
+        "asset": "b",
+        "raw_bytes": 100,
+        "smaller": true,
+        "fits": true
+      }
+    ]
+  },
+  {
+    "name": "tight budget",
+    "input": {
+      "budget_bytes": 0,
+      "assets": {
+        "a": ""
+      }
+    },
+    "expected": [
+      {
+        "asset": "a",
+        "raw_bytes": 0,
+        "smaller": false,
+        "fits": false
+      }
+    ]
+  },
+  {
+    "name": "negative budget",
+    "input": {
+      "budget_bytes": -1,
+      "assets": {}
+    },
+    "error": "budget"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "id": "heap-layout",
+  "title": "First Fit Memory Arena",
+  "bullet": "Simulates first-fit allocations, frees and adjacent free-block coalescing in a bounded memory arena.",
+  "tags": [
+    "Python",
+    "memory management",
+    "allocators",
+    "fragmentation"
+  ],
+  "category": "Applied computing and embedded systems"
+}

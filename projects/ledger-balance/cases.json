@@ -1,0 +1,93 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "postings": [
+        {
+          "journal": "X",
+          "debit": 60,
+          "credit": 0
+        },
+        {
+          "journal": "X",
+          "debit": 0,
+          "credit": 50
+        },
+        {
+          "journal": "Y",
+          "debit": 25,
+          "credit": 0
+        },
+        {
+          "journal": "Y",
+          "debit": 0,
+          "credit": 25
+        }
+      ]
+    },
+    "expected": [
+      {
+        "journal": "X",
+        "debits": 60,
+        "credits": 50,
+        "difference": 10
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "postings": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "postings": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "postings": [
+        {
+          "journal": "Y",
+          "debit": 0,
+          "credit": 25
+        },
+        {
+          "journal": "Y",
+          "debit": 25,
+          "credit": 0
+        },
+        {
+          "journal": "X",
+          "debit": 0,
+          "credit": 50
+        },
+        {
+          "journal": "X",
+          "debit": 60,
+          "credit": 0
+        }
+      ]
+    },
+    "expected": [
+      {
+        "journal": "X",
+        "debits": 60,
+        "credits": 50,
+        "difference": 10
+      }
+    ]
+  }
+]

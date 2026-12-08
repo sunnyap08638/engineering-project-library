@@ -1,0 +1,18 @@
+{
+  "start": "even",
+  "accept": [
+    "even"
+  ],
+  "transitions": {
+    "even": {
+      "1": "odd"
+    },
+    "odd": {
+      "1": "even"
+    }
+  },
+  "symbols": [
+    "1",
+    "1"
+  ]
+}

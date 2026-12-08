@@ -1,0 +1,12 @@
+{
+  "id": "cohort-return",
+  "title": "Signup Cohort Retention",
+  "bullet": "Measures next-month activity by signup cohort with distinct-user counts.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "cohort analysis",
+    "retention"
+  ],
+  "category": "Commerce and accounting"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "experiment-lift",
+  "title": "Experiment Conversion Summary",
+  "bullet": "Compares observed conversion rates with the control arm and reports percentage-point differences.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "experimentation",
+    "A/B testing"
+  ],
+  "category": "Data engineering and product analytics"
+}

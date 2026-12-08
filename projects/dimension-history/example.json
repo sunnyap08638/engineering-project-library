@@ -1,0 +1,24 @@
+{
+  "history": [
+    {
+      "entity": "x",
+      "t": 1,
+      "value": "red"
+    },
+    {
+      "entity": "x",
+      "t": 2,
+      "value": "red"
+    },
+    {
+      "entity": "x",
+      "t": 3,
+      "value": "blue"
+    },
+    {
+      "entity": "x",
+      "t": 4,
+      "value": "red"
+    }
+  ]
+}

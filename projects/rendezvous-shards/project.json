@@ -1,0 +1,11 @@
+{
+  "id": "rendezvous-shards",
+  "title": "Rendezvous Shard Placement",
+  "bullet": "Maps keys to shards and reports which keys move after a shard membership change.",
+  "tags": [
+    "Python",
+    "consistent hashing",
+    "partitioning"
+  ],
+  "category": "Backend and distributed systems"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "json-pointer",
+  "title": "JSON Pointer Resolver",
+  "bullet": "Resolves escaped JSON Pointer paths across arrays and objects and reports missing paths individually.",
+  "tags": [
+    "Python",
+    "JSON Pointer",
+    "API tooling"
+  ],
+  "category": "Developer tools and data formats"
+}

@@ -1,0 +1,8 @@
+{
+  "visits": {
+    "dock": "TEXT",
+    "arrival": "INTEGER",
+    "load_start": "INTEGER",
+    "departure": "INTEGER"
+  }
+}

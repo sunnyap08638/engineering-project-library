@@ -1,0 +1,12 @@
+{
+  "id": "ledger-balance",
+  "title": "Journal Balance Checker",
+  "bullet": "Flags journal entries whose debit and credit totals differ.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "double entry",
+    "accounting systems"
+  ],
+  "category": "Commerce and accounting"
+}

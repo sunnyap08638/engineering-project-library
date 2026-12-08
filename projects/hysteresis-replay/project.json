@@ -1,0 +1,11 @@
+{
+  "id": "hysteresis-replay",
+  "title": "Thermostat Hysteresis Replay",
+  "bullet": "Simulates a two-threshold thermostat and records state changes across a temperature trace.",
+  "tags": [
+    "Python",
+    "control systems",
+    "embedded software"
+  ],
+  "category": "Applied computing and embedded systems"
+}

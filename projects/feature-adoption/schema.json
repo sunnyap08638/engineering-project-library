@@ -1,0 +1,12 @@
+{
+  "accounts": {
+    "account": "TEXT"
+  },
+  "features": {
+    "feature": "TEXT"
+  },
+  "events": {
+    "account": "TEXT",
+    "feature": "TEXT"
+  }
+}

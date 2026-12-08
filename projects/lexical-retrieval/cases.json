@@ -1,0 +1,42 @@
+[
+  {
+    "name": "length-normalized ranking",
+    "input": {
+      "documents": {
+        "A": "red red",
+        "B": "red blue",
+        "C": "green"
+      },
+      "query": "RED"
+    },
+    "expected": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "name": "terms absent",
+    "input": {
+      "documents": {
+        "A": "hi",
+        "B": ""
+      },
+      "query": "bye"
+    },
+    "expected": []
+  },
+  {
+    "name": "ties",
+    "input": {
+      "documents": {
+        "z": "hi",
+        "a": "hi"
+      },
+      "query": "hi hi"
+    },
+    "expected": [
+      "a",
+      "z"
+    ]
+  }
+]

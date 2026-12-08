@@ -1,0 +1,11 @@
+{
+  "assets": {
+    "asset": "TEXT",
+    "hours": "INTEGER",
+    "interval": "INTEGER"
+  },
+  "service": {
+    "asset": "TEXT",
+    "hours": "INTEGER"
+  }
+}

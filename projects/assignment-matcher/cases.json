@@ -1,0 +1,43 @@
+[
+  {
+    "name": "augmenting path",
+    "input": {
+      "eligibility": {
+        "Ana": [
+          "A",
+          "B"
+        ],
+        "Ben": [
+          "A"
+        ]
+      }
+    },
+    "expected": {
+      "A": "Ben",
+      "B": "Ana"
+    }
+  },
+  {
+    "name": "understaffed",
+    "input": {
+      "eligibility": {
+        "A": [
+          "desk"
+        ],
+        "B": [
+          "desk"
+        ]
+      }
+    },
+    "expected": {
+      "desk": "A"
+    }
+  },
+  {
+    "name": "no shifts",
+    "input": {
+      "eligibility": {}
+    },
+    "expected": {}
+  }
+]

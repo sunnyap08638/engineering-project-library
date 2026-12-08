@@ -1,0 +1,10 @@
+{
+  "budgets": {
+    "dept": "TEXT",
+    "cents": "INTEGER"
+  },
+  "expenses": {
+    "dept": "TEXT",
+    "cents": "INTEGER"
+  }
+}

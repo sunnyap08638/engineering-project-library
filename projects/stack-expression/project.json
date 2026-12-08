@@ -1,0 +1,11 @@
+{
+  "id": "stack-expression",
+  "title": "Postfix Expression Evaluator",
+  "bullet": "Evaluates postfix arithmetic expressions with exact rational numbers and reports malformed stack operations.",
+  "tags": [
+    "Python",
+    "interpreters",
+    "stack machines"
+  ],
+  "category": "Applied computing and embedded systems"
+}

@@ -1,0 +1,25 @@
+{
+  "titles": [
+    {
+      "title": "atlas",
+      "available": 1
+    }
+  ],
+  "holds": [
+    {
+      "title": "atlas",
+      "hold": "C",
+      "t": 4
+    },
+    {
+      "title": "atlas",
+      "hold": "B",
+      "t": 2
+    },
+    {
+      "title": "atlas",
+      "hold": "A",
+      "t": 2
+    }
+  ]
+}

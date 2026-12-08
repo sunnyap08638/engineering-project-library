@@ -1,0 +1,39 @@
+[
+  {
+    "name": "bounded suggestions",
+    "input": {
+      "names": [
+        "catalog",
+        "cat",
+        "car",
+        "cat"
+      ],
+      "prefix": "ca",
+      "limit": 2
+    },
+    "expected": [
+      "car",
+      "cat"
+    ]
+  },
+  {
+    "name": "no match",
+    "input": {
+      "names": [
+        "cat"
+      ],
+      "prefix": "z",
+      "limit": 3
+    },
+    "expected": []
+  },
+  {
+    "name": "bad limit",
+    "input": {
+      "names": [],
+      "prefix": "",
+      "limit": -1
+    },
+    "error": "limit"
+  }
+]

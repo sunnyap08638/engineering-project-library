@@ -1,0 +1,26 @@
+{
+  "budgets": [
+    {
+      "dept": "A",
+      "cents": 100
+    },
+    {
+      "dept": "B",
+      "cents": 50
+    }
+  ],
+  "expenses": [
+    {
+      "dept": "A",
+      "cents": 90
+    },
+    {
+      "dept": "A",
+      "cents": 25
+    },
+    {
+      "dept": "C",
+      "cents": 5
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "targets": [
+        {
+          "dataset": "dashboard"
+        }
+      ],
+      "edges": [
+        {
+          "child": "dashboard",
+          "parent": "facts"
+        },
+        {
+          "child": "facts",
+          "parent": "raw"
+        },
+        {
+          "child": "dashboard",
+          "parent": "raw"
+        },
+        {
+          "child": "raw",
+          "parent": "facts"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "root": "dashboard",
+        "upstream": "facts"
+      },
+      {
+        "root": "dashboard",
+        "upstream": "raw"
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "targets": [],
+      "edges": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "targets": [
+        {}
+      ],
+      "edges": [
+        {
+          "child": "dashboard",
+          "parent": "facts"
+        },
+        {
+          "child": "facts",
+          "parent": "raw"
+        },
+        {
+          "child": "dashboard",
+          "parent": "raw"
+        },
+        {
+          "child": "raw",
+          "parent": "facts"
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "targets": [
+        {
+          "dataset": "dashboard"
+        }
+      ],
+      "edges": [
+        {
+          "child": "raw",
+          "parent": "facts"
+        },
+        {
+          "child": "dashboard",
+          "parent": "raw"
+        },
+        {
+          "child": "facts",
+          "parent": "raw"
+        },
+        {
+          "child": "dashboard",
+          "parent": "facts"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "root": "dashboard",
+        "upstream": "facts"
+      },
+      {
+        "root": "dashboard",
+        "upstream": "raw"
+      }
+    ]
+  }
+]

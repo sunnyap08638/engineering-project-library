@@ -1,0 +1,12 @@
+{
+  "orders": {
+    "line": "TEXT",
+    "sku": "TEXT",
+    "day": "INTEGER"
+  },
+  "prices": {
+    "sku": "TEXT",
+    "day": "INTEGER",
+    "cents": "INTEGER"
+  }
+}

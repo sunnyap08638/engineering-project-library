@@ -1,0 +1,10 @@
+{
+  "prior": {
+    "key": "TEXT",
+    "value": "TEXT"
+  },
+  "current": {
+    "key": "TEXT",
+    "value": "TEXT"
+  }
+}

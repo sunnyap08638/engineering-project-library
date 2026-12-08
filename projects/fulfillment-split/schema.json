@@ -1,0 +1,10 @@
+{
+  "lines": {
+    "line": "TEXT",
+    "ordered": "INTEGER"
+  },
+  "shipments": {
+    "line": "TEXT",
+    "shipped": "INTEGER"
+  }
+}

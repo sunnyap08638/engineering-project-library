@@ -1,0 +1,48 @@
+[
+  {
+    "name": "refresh changes eviction",
+    "input": {
+      "capacity": 2,
+      "keys": [
+        "a",
+        "b",
+        "a",
+        "c"
+      ]
+    },
+    "expected": {
+      "hits": 1,
+      "misses": 3,
+      "evicted": [
+        "b"
+      ],
+      "oldest_first": [
+        "a",
+        "c"
+      ]
+    }
+  },
+  {
+    "name": "disabled",
+    "input": {
+      "capacity": 0,
+      "keys": [
+        "a"
+      ]
+    },
+    "expected": {
+      "hits": 0,
+      "misses": 1,
+      "evicted": [],
+      "oldest_first": []
+    }
+  },
+  {
+    "name": "invalid",
+    "input": {
+      "capacity": -1,
+      "keys": []
+    },
+    "error": "capacity"
+  }
+]

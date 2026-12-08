@@ -1,0 +1,12 @@
+{
+  "id": "basket-affinity",
+  "title": "Market Basket Pairs",
+  "bullet": "Counts product pairs purchased together across distinct shopping baskets.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "market basket analysis",
+    "merchandising"
+  ],
+  "category": "Commerce and accounting"
+}

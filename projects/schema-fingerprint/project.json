@@ -1,0 +1,11 @@
+{
+  "id": "schema-fingerprint",
+  "title": "JSON Field Type Profiler",
+  "bullet": "Profiles top-level fields across JSON records and reports observed types and missing-value counts.",
+  "tags": [
+    "Python",
+    "schema inference",
+    "data profiling"
+  ],
+  "category": "Developer tools and data formats"
+}

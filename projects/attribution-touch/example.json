@@ -1,0 +1,36 @@
+{
+  "conversions": [
+    {
+      "conversion": "C1",
+      "visitor": "v",
+      "t": 12,
+      "lookback": 4
+    },
+    {
+      "conversion": "C2",
+      "visitor": "q",
+      "t": 10,
+      "lookback": 2
+    }
+  ],
+  "touches": [
+    {
+      "id": "T1",
+      "visitor": "v",
+      "t": 7,
+      "channel": "old"
+    },
+    {
+      "id": "T2",
+      "visitor": "v",
+      "t": 10,
+      "channel": "email"
+    },
+    {
+      "id": "T3",
+      "visitor": "v",
+      "t": 13,
+      "channel": "future"
+    }
+  ]
+}

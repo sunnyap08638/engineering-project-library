@@ -1,0 +1,30 @@
+{
+  "lines": [
+    {
+      "line": "A",
+      "ordered": 9
+    },
+    {
+      "line": "B",
+      "ordered": 2
+    },
+    {
+      "line": "C",
+      "ordered": 1
+    }
+  ],
+  "shipments": [
+    {
+      "line": "A",
+      "shipped": 3
+    },
+    {
+      "line": "A",
+      "shipped": 4
+    },
+    {
+      "line": "B",
+      "shipped": 2
+    }
+  ]
+}

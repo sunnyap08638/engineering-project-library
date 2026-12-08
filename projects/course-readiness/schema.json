@@ -1,0 +1,16 @@
+{
+  "learners": {
+    "learner": "TEXT"
+  },
+  "courses": {
+    "course": "TEXT"
+  },
+  "requires": {
+    "course": "TEXT",
+    "prereq": "TEXT"
+  },
+  "passed": {
+    "learner": "TEXT",
+    "course": "TEXT"
+  }
+}

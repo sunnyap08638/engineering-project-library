@@ -1,0 +1,29 @@
+{
+  "stocks": [
+    {
+      "sku": "A",
+      "day": 1,
+      "units": 0
+    },
+    {
+      "sku": "A",
+      "day": 2,
+      "units": 0
+    },
+    {
+      "sku": "A",
+      "day": 3,
+      "units": 5
+    },
+    {
+      "sku": "A",
+      "day": 4,
+      "units": 0
+    },
+    {
+      "sku": "A",
+      "day": 6,
+      "units": 0
+    }
+  ]
+}

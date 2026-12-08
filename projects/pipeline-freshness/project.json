@@ -1,0 +1,13 @@
+{
+  "id": "pipeline-freshness",
+  "title": "Pipeline Freshness Audit",
+  "bullet": "Compares the latest successful pipeline run against a per-dataset freshness target.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "data pipelines",
+    "freshness",
+    "ETL"
+  ],
+  "category": "Reliability and infrastructure"
+}

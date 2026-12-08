@@ -1,0 +1,144 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "tickets": [
+        {
+          "ticket": "A",
+          "opened": 4
+        },
+        {
+          "ticket": "B",
+          "opened": 8
+        }
+      ],
+      "messages": [
+        {
+          "ticket": "A",
+          "t": 2,
+          "kind": "agent_reply"
+        },
+        {
+          "ticket": "A",
+          "t": 5,
+          "kind": "note"
+        },
+        {
+          "ticket": "A",
+          "t": 9,
+          "kind": "agent_reply"
+        },
+        {
+          "ticket": "A",
+          "t": 11,
+          "kind": "agent_reply"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "ticket": "A",
+        "minutes_to_reply": 5,
+        "status": "answered"
+      },
+      {
+        "ticket": "B",
+        "minutes_to_reply": null,
+        "status": "waiting"
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "tickets": [],
+      "messages": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "tickets": [
+        {}
+      ],
+      "messages": [
+        {
+          "ticket": "A",
+          "t": 2,
+          "kind": "agent_reply"
+        },
+        {
+          "ticket": "A",
+          "t": 5,
+          "kind": "note"
+        },
+        {
+          "ticket": "A",
+          "t": 9,
+          "kind": "agent_reply"
+        },
+        {
+          "ticket": "A",
+          "t": 11,
+          "kind": "agent_reply"
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "tickets": [
+        {
+          "ticket": "B",
+          "opened": 8
+        },
+        {
+          "ticket": "A",
+          "opened": 4
+        }
+      ],
+      "messages": [
+        {
+          "ticket": "A",
+          "t": 11,
+          "kind": "agent_reply"
+        },
+        {
+          "ticket": "A",
+          "t": 9,
+          "kind": "agent_reply"
+        },
+        {
+          "ticket": "A",
+          "t": 5,
+          "kind": "note"
+        },
+        {
+          "ticket": "A",
+          "t": 2,
+          "kind": "agent_reply"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "ticket": "A",
+        "minutes_to_reply": 5,
+        "status": "answered"
+      },
+      {
+        "ticket": "B",
+        "minutes_to_reply": null,
+        "status": "waiting"
+      }
+    ]
+  }
+]

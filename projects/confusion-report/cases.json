@@ -1,0 +1,52 @@
+[
+  {
+    "name": "extra predicted label",
+    "input": {
+      "actual": [
+        "a",
+        "a",
+        "b"
+      ],
+      "predicted": [
+        "a",
+        "c",
+        "a"
+      ]
+    },
+    "expected": {
+      "a": {
+        "support": 2,
+        "precision": 0.5,
+        "recall": 0.5
+      },
+      "b": {
+        "support": 1,
+        "precision": null,
+        "recall": 0
+      },
+      "c": {
+        "support": 0,
+        "precision": 0,
+        "recall": null
+      }
+    }
+  },
+  {
+    "name": "empty",
+    "input": {
+      "actual": [],
+      "predicted": []
+    },
+    "expected": {}
+  },
+  {
+    "name": "unpaired",
+    "input": {
+      "actual": [
+        "a"
+      ],
+      "predicted": []
+    },
+    "error": "mismatch"
+  }
+]

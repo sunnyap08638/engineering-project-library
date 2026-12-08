@@ -1,0 +1,25 @@
+{
+  "pools": [
+    {
+      "pool": "ops",
+      "cents": 10
+    }
+  ],
+  "usage": [
+    {
+      "pool": "ops",
+      "team": "A",
+      "weight": 1
+    },
+    {
+      "pool": "ops",
+      "team": "B",
+      "weight": 1
+    },
+    {
+      "pool": "ops",
+      "team": "C",
+      "weight": 1
+    }
+  ]
+}

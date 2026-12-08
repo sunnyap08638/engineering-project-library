@@ -1,0 +1,70 @@
+[
+  {
+    "name": "wrap next shelf",
+    "input": {
+      "width": 8,
+      "sprites": [
+        [
+          "a",
+          5,
+          2
+        ],
+        [
+          "b",
+          3,
+          4
+        ],
+        [
+          "c",
+          1,
+          1
+        ]
+      ]
+    },
+    "expected": {
+      "height": 5,
+      "positions": [
+        {
+          "name": "a",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "name": "b",
+          "x": 5,
+          "y": 0
+        },
+        {
+          "name": "c",
+          "x": 0,
+          "y": 4
+        }
+      ]
+    }
+  },
+  {
+    "name": "empty atlas",
+    "input": {
+      "width": 2,
+      "sprites": []
+    },
+    "expected": {
+      "height": 0,
+      "positions": []
+    }
+  },
+  {
+    "name": "oversized",
+    "input": {
+      "width": 3,
+      "sprites": [
+        [
+          "x",
+          4,
+          1
+        ]
+      ]
+    },
+    "error": "fit"
+  }
+]

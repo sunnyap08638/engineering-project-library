@@ -1,0 +1,95 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "deliveries": [
+        {
+          "vendor": "V1",
+          "promised": 4,
+          "actual": 5
+        },
+        {
+          "vendor": "V1",
+          "promised": 7,
+          "actual": 6
+        },
+        {
+          "vendor": "V2",
+          "promised": 2,
+          "actual": 2
+        }
+      ]
+    },
+    "expected": [
+      {
+        "vendor": "V1",
+        "delivered": 2,
+        "on_time": 1,
+        "worst_late_days": 1
+      },
+      {
+        "vendor": "V2",
+        "delivered": 1,
+        "on_time": 1,
+        "worst_late_days": 0
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "deliveries": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "deliveries": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "deliveries": [
+        {
+          "vendor": "V2",
+          "promised": 2,
+          "actual": 2
+        },
+        {
+          "vendor": "V1",
+          "promised": 7,
+          "actual": 6
+        },
+        {
+          "vendor": "V1",
+          "promised": 4,
+          "actual": 5
+        }
+      ]
+    },
+    "expected": [
+      {
+        "vendor": "V1",
+        "delivered": 2,
+        "on_time": 1,
+        "worst_late_days": 1
+      },
+      {
+        "vendor": "V2",
+        "delivered": 1,
+        "on_time": 1,
+        "worst_late_days": 0
+      }
+    ]
+  }
+]

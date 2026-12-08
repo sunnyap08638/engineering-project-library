@@ -1,0 +1,11 @@
+{
+  "id": "image-histogram",
+  "title": "Grayscale Histogram Equalizer",
+  "bullet": "Remaps grayscale pixels using a cumulative histogram to expand tonal range.",
+  "tags": [
+    "Python",
+    "image processing",
+    "histogram equalization"
+  ],
+  "category": "Media, geometry and model evaluation"
+}

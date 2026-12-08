@@ -1,0 +1,56 @@
+[
+  {
+    "name": "release change set",
+    "input": {
+      "before": {
+        "a": "x",
+        "b": "gone",
+        "c": "keep"
+      },
+      "after": {
+        "a": "y",
+        "c": "keep",
+        "d": "new"
+      }
+    },
+    "expected": {
+      "added": [
+        "d"
+      ],
+      "removed": [
+        "b"
+      ],
+      "modified": [
+        "a"
+      ]
+    }
+  },
+  {
+    "name": "identical",
+    "input": {
+      "before": {
+        "a": "\u00e9"
+      },
+      "after": {
+        "a": "\u00e9"
+      }
+    },
+    "expected": {
+      "added": [],
+      "removed": [],
+      "modified": []
+    }
+  },
+  {
+    "name": "empty",
+    "input": {
+      "before": {},
+      "after": {}
+    },
+    "expected": {
+      "added": [],
+      "removed": [],
+      "modified": []
+    }
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "telemetry-gaps",
+  "title": "Telemetry Gap Detector",
+  "bullet": "Locates missing sampling intervals by comparing consecutive device timestamps with the configured cadence.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "telemetry",
+    "monitoring",
+    "time series"
+  ],
+  "category": "Reliability and infrastructure"
+}

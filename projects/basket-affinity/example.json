@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "basket": "1",
+      "sku": "A"
+    },
+    {
+      "basket": "1",
+      "sku": "A"
+    },
+    {
+      "basket": "1",
+      "sku": "B"
+    },
+    {
+      "basket": "1",
+      "sku": "C"
+    },
+    {
+      "basket": "2",
+      "sku": "A"
+    },
+    {
+      "basket": "2",
+      "sku": "B"
+    }
+  ]
+}

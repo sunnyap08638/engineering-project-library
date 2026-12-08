@@ -1,0 +1,12 @@
+{
+  "rooms": {
+    "room": "TEXT",
+    "capacity": "INTEGER"
+  },
+  "bookings": {
+    "room": "TEXT",
+    "start": "INTEGER",
+    "stop": "INTEGER",
+    "attendees": "INTEGER"
+  }
+}

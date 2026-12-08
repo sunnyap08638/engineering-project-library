@@ -1,0 +1,7 @@
+{
+  "runs": {
+    "build": "TEXT",
+    "testcase": "TEXT",
+    "outcome": "TEXT"
+  }
+}

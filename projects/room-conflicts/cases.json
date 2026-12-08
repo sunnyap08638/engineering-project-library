@@ -1,0 +1,121 @@
+[
+  {
+    "name": "overlapping groups exceed capacity",
+    "input": {
+      "rooms": [
+        {
+          "room": "lab",
+          "capacity": 6
+        }
+      ],
+      "bookings": [
+        {
+          "room": "lab",
+          "start": 0,
+          "stop": 5,
+          "attendees": 4
+        },
+        {
+          "room": "lab",
+          "start": 2,
+          "stop": 7,
+          "attendees": 3
+        },
+        {
+          "room": "lab",
+          "start": 5,
+          "stop": 6,
+          "attendees": 1
+        }
+      ]
+    },
+    "expected": [
+      {
+        "room": "lab",
+        "start": 2,
+        "stop": 5,
+        "occupancy": 7,
+        "excess": 1
+      }
+    ]
+  },
+  {
+    "name": "empty rooms",
+    "input": {
+      "rooms": [],
+      "bookings": []
+    },
+    "expected": []
+  },
+  {
+    "name": "back-to-back capacity is reusable",
+    "input": {
+      "rooms": [
+        {
+          "room": "lab",
+          "capacity": 3
+        }
+      ],
+      "bookings": [
+        {
+          "room": "lab",
+          "start": 0,
+          "stop": 2,
+          "attendees": 3
+        },
+        {
+          "room": "lab",
+          "start": 2,
+          "stop": 4,
+          "attendees": 3
+        }
+      ]
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "rooms": [
+        {
+          "room": "lab",
+          "capacity": 6
+        }
+      ],
+      "bookings": [
+        {
+          "room": "lab",
+          "start": 5,
+          "stop": 6,
+          "attendees": 1
+        },
+        {
+          "room": "lab",
+          "start": 2,
+          "stop": 7,
+          "attendees": 3
+        },
+        {
+          "room": "lab",
+          "start": 0,
+          "stop": 5,
+          "attendees": 4
+        }
+      ]
+    },
+    "expected": [
+      {
+        "room": "lab",
+        "start": 2,
+        "stop": 5,
+        "occupancy": 7,
+        "excess": 1
+      }
+    ]
+  }
+]

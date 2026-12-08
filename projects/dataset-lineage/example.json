@@ -1,0 +1,25 @@
+{
+  "targets": [
+    {
+      "dataset": "dashboard"
+    }
+  ],
+  "edges": [
+    {
+      "child": "dashboard",
+      "parent": "facts"
+    },
+    {
+      "child": "facts",
+      "parent": "raw"
+    },
+    {
+      "child": "dashboard",
+      "parent": "raw"
+    },
+    {
+      "child": "raw",
+      "parent": "facts"
+    }
+  ]
+}

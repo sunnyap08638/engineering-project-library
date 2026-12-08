@@ -1,0 +1,12 @@
+{
+  "id": "queue-backlog",
+  "title": "Queue Backlog Timeline",
+  "bullet": "Reconstructs queue depth and peak backlog from timestamped arrivals and departures.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "message queues",
+    "backlog"
+  ],
+  "category": "Reliability and infrastructure"
+}

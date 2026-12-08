@@ -1,0 +1,152 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "invoices": [
+        {
+          "invoice": "A",
+          "cents": 90
+        },
+        {
+          "invoice": "B",
+          "cents": 30
+        },
+        {
+          "invoice": "C",
+          "cents": 20
+        },
+        {
+          "invoice": "D",
+          "cents": 10
+        }
+      ],
+      "payments": [
+        {
+          "invoice": "A",
+          "cents": 30
+        },
+        {
+          "invoice": "A",
+          "cents": 20
+        },
+        {
+          "invoice": "B",
+          "cents": 40
+        },
+        {
+          "invoice": "D",
+          "cents": 10
+        }
+      ]
+    },
+    "expected": [
+      {
+        "invoice": "A",
+        "balance": 40
+      },
+      {
+        "invoice": "B",
+        "balance": -10
+      },
+      {
+        "invoice": "C",
+        "balance": 20
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "invoices": [],
+      "payments": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "invoices": [
+        {}
+      ],
+      "payments": [
+        {
+          "invoice": "A",
+          "cents": 30
+        },
+        {
+          "invoice": "A",
+          "cents": 20
+        },
+        {
+          "invoice": "B",
+          "cents": 40
+        },
+        {
+          "invoice": "D",
+          "cents": 10
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "invoices": [
+        {
+          "invoice": "D",
+          "cents": 10
+        },
+        {
+          "invoice": "C",
+          "cents": 20
+        },
+        {
+          "invoice": "B",
+          "cents": 30
+        },
+        {
+          "invoice": "A",
+          "cents": 90
+        }
+      ],
+      "payments": [
+        {
+          "invoice": "D",
+          "cents": 10
+        },
+        {
+          "invoice": "B",
+          "cents": 40
+        },
+        {
+          "invoice": "A",
+          "cents": 20
+        },
+        {
+          "invoice": "A",
+          "cents": 30
+        }
+      ]
+    },
+    "expected": [
+      {
+        "invoice": "A",
+        "balance": 40
+      },
+      {
+        "invoice": "B",
+        "balance": -10
+      },
+      {
+        "invoice": "C",
+        "balance": 20
+      }
+    ]
+  }
+]

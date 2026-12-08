@@ -1,0 +1,10 @@
+{
+  "routes": {
+    "route": "TEXT",
+    "target": "INTEGER"
+  },
+  "departures": {
+    "route": "TEXT",
+    "t": "INTEGER"
+  }
+}

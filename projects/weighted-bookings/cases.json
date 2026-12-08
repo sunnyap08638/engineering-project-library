@@ -1,0 +1,58 @@
+[
+  {
+    "name": "two compatible slots",
+    "input": {
+      "bookings": [
+        {
+          "id": "a",
+          "start": 0,
+          "stop": 2,
+          "value": 3
+        },
+        {
+          "id": "b",
+          "start": 2,
+          "stop": 4,
+          "value": 4
+        },
+        {
+          "id": "c",
+          "start": 0,
+          "stop": 4,
+          "value": 6
+        }
+      ]
+    },
+    "expected": {
+      "value": 7,
+      "bookings": [
+        "a",
+        "b"
+      ]
+    }
+  },
+  {
+    "name": "empty",
+    "input": {
+      "bookings": []
+    },
+    "expected": {
+      "value": 0,
+      "bookings": []
+    }
+  },
+  {
+    "name": "reversed",
+    "input": {
+      "bookings": [
+        {
+          "id": "x",
+          "start": 2,
+          "stop": 1,
+          "value": 0
+        }
+      ]
+    },
+    "error": "invalid"
+  }
+]

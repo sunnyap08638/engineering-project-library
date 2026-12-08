@@ -1,0 +1,128 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "videos": [
+        {
+          "video": "v",
+          "duration": 20
+        }
+      ],
+      "events": [
+        {
+          "video": "v",
+          "session": "a",
+          "position": 2
+        },
+        {
+          "video": "v",
+          "session": "a",
+          "position": 20
+        },
+        {
+          "video": "v",
+          "session": "b",
+          "position": 10
+        },
+        {
+          "video": "v",
+          "session": "c",
+          "position": 3
+        }
+      ]
+    },
+    "expected": [
+      {
+        "video": "v",
+        "sessions": 3,
+        "reached_half": 2,
+        "completed": 1
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "videos": [],
+      "events": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "videos": [
+        {}
+      ],
+      "events": [
+        {
+          "video": "v",
+          "session": "a",
+          "position": 2
+        },
+        {
+          "video": "v",
+          "session": "a",
+          "position": 20
+        },
+        {
+          "video": "v",
+          "session": "b",
+          "position": 10
+        },
+        {
+          "video": "v",
+          "session": "c",
+          "position": 3
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "videos": [
+        {
+          "video": "v",
+          "duration": 20
+        }
+      ],
+      "events": [
+        {
+          "video": "v",
+          "session": "c",
+          "position": 3
+        },
+        {
+          "video": "v",
+          "session": "b",
+          "position": 10
+        },
+        {
+          "video": "v",
+          "session": "a",
+          "position": 20
+        },
+        {
+          "video": "v",
+          "session": "a",
+          "position": 2
+        }
+      ]
+    },
+    "expected": [
+      {
+        "video": "v",
+        "sessions": 3,
+        "reached_half": 2,
+        "completed": 1
+      }
+    ]
+  }
+]

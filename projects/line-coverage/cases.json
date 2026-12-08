@@ -1,0 +1,77 @@
+[
+  {
+    "name": "overlap and non-code lines",
+    "input": {
+      "executable": {
+        "a": [
+          1,
+          3,
+          5
+        ],
+        "b": []
+      },
+      "shards": [
+        {
+          "a": [
+            1,
+            2
+          ]
+        },
+        {
+          "a": [
+            1,
+            5
+          ]
+        }
+      ]
+    },
+    "expected": {
+      "a": {
+        "covered": 2,
+        "missing": [
+          3
+        ],
+        "percent": 66.67
+      },
+      "b": {
+        "covered": 0,
+        "missing": [],
+        "percent": null
+      }
+    }
+  },
+  {
+    "name": "no coverage",
+    "input": {
+      "executable": {
+        "a": [
+          2
+        ]
+      },
+      "shards": []
+    },
+    "expected": {
+      "a": {
+        "covered": 0,
+        "missing": [
+          2
+        ],
+        "percent": 0
+      }
+    }
+  },
+  {
+    "name": "no source",
+    "input": {
+      "executable": {},
+      "shards": [
+        {
+          "a": [
+            1
+          ]
+        }
+      ]
+    },
+    "expected": {}
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "id": "effective-prices",
+  "title": "Effective-Date Price Lookup",
+  "bullet": "Resolves the latest eligible historical price for each order line and flags missing prices.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "pricing",
+    "temporal joins"
+  ],
+  "category": "Commerce and accounting"
+}

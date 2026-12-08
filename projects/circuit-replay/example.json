@@ -1,0 +1,26 @@
+{
+  "threshold": 2,
+  "cooldown": 3,
+  "calls": [
+    [
+      0,
+      false
+    ],
+    [
+      1,
+      false
+    ],
+    [
+      3,
+      true
+    ],
+    [
+      4,
+      true
+    ],
+    [
+      5,
+      true
+    ]
+  ]
+}

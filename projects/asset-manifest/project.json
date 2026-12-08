@@ -1,0 +1,11 @@
+{
+  "id": "asset-manifest",
+  "title": "Static Asset Manifest Comparator",
+  "bullet": "Produces a content-based change set for text assets across two release manifests.",
+  "tags": [
+    "Python",
+    "build artifacts",
+    "content hashing"
+  ],
+  "category": "Developer tools and data formats"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "lru-cache",
+  "title": "LRU Cache Replay",
+  "bullet": "Replays an access trace against a bounded LRU cache and reports hits, misses and evictions.",
+  "tags": [
+    "Python",
+    "caching",
+    "LRU",
+    "backend"
+  ],
+  "category": "Backend and distributed systems"
+}

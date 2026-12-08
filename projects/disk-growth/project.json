@@ -1,0 +1,12 @@
+{
+  "id": "disk-growth",
+  "title": "Storage Growth Tracker",
+  "bullet": "Computes changes in used storage and average daily growth between volume snapshots.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "capacity planning",
+    "storage"
+  ],
+  "category": "Reliability and infrastructure"
+}

@@ -1,0 +1,10 @@
+{
+  "plans": {
+    "item": "TEXT",
+    "planned": "INTEGER"
+  },
+  "releases": {
+    "item": "TEXT",
+    "day": "INTEGER"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "snapshots": [
+    {
+      "volume": "v",
+      "day": 1,
+      "used": 30
+    },
+    {
+      "volume": "v",
+      "day": 5,
+      "used": 40
+    },
+    {
+      "volume": "v",
+      "day": 6,
+      "used": 38
+    },
+    {
+      "volume": "w",
+      "day": 2,
+      "used": 10
+    }
+  ]
+}

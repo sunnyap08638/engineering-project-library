@@ -1,0 +1,12 @@
+{
+  "id": "log-template-counts",
+  "title": "Log Template Burst Comparison",
+  "bullet": "Compares per-template event counts across two observation windows and ranks increases.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "logging",
+    "incident triage"
+  ],
+  "category": "Reliability and infrastructure"
+}

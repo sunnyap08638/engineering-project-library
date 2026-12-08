@@ -1,0 +1,33 @@
+{
+  "assets": [
+    {
+      "asset": "A",
+      "hours": 70,
+      "interval": 20
+    },
+    {
+      "asset": "B",
+      "hours": 10,
+      "interval": 10
+    },
+    {
+      "asset": "C",
+      "hours": 16,
+      "interval": 10
+    }
+  ],
+  "service": [
+    {
+      "asset": "A",
+      "hours": 10
+    },
+    {
+      "asset": "A",
+      "hours": 45
+    },
+    {
+      "asset": "C",
+      "hours": 9
+    }
+  ]
+}

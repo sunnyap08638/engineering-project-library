@@ -1,0 +1,105 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "snapshots": [
+        {
+          "volume": "v",
+          "day": 1,
+          "used": 30
+        },
+        {
+          "volume": "v",
+          "day": 5,
+          "used": 40
+        },
+        {
+          "volume": "v",
+          "day": 6,
+          "used": 38
+        },
+        {
+          "volume": "w",
+          "day": 2,
+          "used": 10
+        }
+      ]
+    },
+    "expected": [
+      {
+        "volume": "v",
+        "day": 5,
+        "delta": 10,
+        "per_day": 2.5
+      },
+      {
+        "volume": "v",
+        "day": 6,
+        "delta": -2,
+        "per_day": -2
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "snapshots": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "snapshots": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "snapshots": [
+        {
+          "volume": "w",
+          "day": 2,
+          "used": 10
+        },
+        {
+          "volume": "v",
+          "day": 6,
+          "used": 38
+        },
+        {
+          "volume": "v",
+          "day": 5,
+          "used": 40
+        },
+        {
+          "volume": "v",
+          "day": 1,
+          "used": 30
+        }
+      ]
+    },
+    "expected": [
+      {
+        "volume": "v",
+        "day": 5,
+        "delta": 10,
+        "per_day": 2.5
+      },
+      {
+        "volume": "v",
+        "day": 6,
+        "delta": -2,
+        "per_day": -2
+      }
+    ]
+  }
+]

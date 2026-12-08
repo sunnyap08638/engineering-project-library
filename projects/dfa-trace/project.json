@@ -1,0 +1,11 @@
+{
+  "id": "dfa-trace",
+  "title": "Finite Automaton Trace Viewer",
+  "bullet": "Traces a deterministic finite automaton over symbol sequences and reports the first undefined transition.",
+  "tags": [
+    "Python",
+    "automata",
+    "state machines"
+  ],
+  "category": "Applied computing and embedded systems"
+}

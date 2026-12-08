@@ -1,0 +1,7 @@
+{
+  "readings": {
+    "meter": "TEXT",
+    "t": "INTEGER",
+    "reading": "INTEGER"
+  }
+}

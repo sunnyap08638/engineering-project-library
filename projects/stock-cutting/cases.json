@@ -1,0 +1,42 @@
+[
+  {
+    "name": "repeat shorter cut",
+    "input": {
+      "length": 7,
+      "prices": {
+        "3": 5,
+        "6": 8
+      }
+    },
+    "expected": {
+      "value": 10,
+      "cuts": [
+        3,
+        3
+      ],
+      "unused": 1
+    }
+  },
+  {
+    "name": "no stock",
+    "input": {
+      "length": 0,
+      "prices": {}
+    },
+    "expected": {
+      "value": 0,
+      "cuts": [],
+      "unused": 0
+    }
+  },
+  {
+    "name": "zero cut",
+    "input": {
+      "length": 2,
+      "prices": {
+        "0": 2
+      }
+    },
+    "error": "invalid"
+  }
+]

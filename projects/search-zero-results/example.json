@@ -1,0 +1,34 @@
+{
+  "searches": [
+    {
+      "session": "1",
+      "phrase": " Cap ",
+      "results": 0
+    },
+    {
+      "session": "1",
+      "phrase": "cap",
+      "results": 0
+    },
+    {
+      "session": "2",
+      "phrase": "CAP",
+      "results": 0
+    },
+    {
+      "session": "3",
+      "phrase": "cap",
+      "results": 1
+    },
+    {
+      "session": "4",
+      "phrase": "bolt",
+      "results": 0
+    },
+    {
+      "session": "4",
+      "phrase": " ",
+      "results": 0
+    }
+  ]
+}

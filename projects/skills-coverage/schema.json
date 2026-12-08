@@ -1,0 +1,10 @@
+{
+  "requirements": {
+    "skill": "TEXT",
+    "minimum": "INTEGER"
+  },
+  "roster": {
+    "person": "TEXT",
+    "skill": "TEXT"
+  }
+}

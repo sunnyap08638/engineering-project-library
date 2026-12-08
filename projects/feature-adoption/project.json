@@ -1,0 +1,12 @@
+{
+  "id": "feature-adoption",
+  "title": "Feature Adoption Breadth",
+  "bullet": "Counts distinct adopted features per active account and measures coverage of the released feature catalog.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "product management",
+    "feature adoption"
+  ],
+  "category": "Operations and customer analytics"
+}

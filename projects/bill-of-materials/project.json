@@ -1,0 +1,12 @@
+{
+  "id": "bill-of-materials",
+  "title": "Bill of Materials Explosion",
+  "bullet": "Expands multilevel assembly quantities and combines repeated leaf components across branches.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "bill of materials",
+    "materials planning"
+  ],
+  "category": "Manufacturing and logistics"
+}

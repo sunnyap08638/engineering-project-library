@@ -1,0 +1,61 @@
+[
+  {
+    "name": "queued third task",
+    "input": {
+      "workers": 2,
+      "jobs": [
+        [
+          "a",
+          0,
+          4
+        ],
+        [
+          "b",
+          0,
+          3
+        ],
+        [
+          "c",
+          1,
+          2
+        ]
+      ]
+    },
+    "expected": [
+      {
+        "job": "a",
+        "worker": 0,
+        "start": 0,
+        "wait": 0
+      },
+      {
+        "job": "b",
+        "worker": 1,
+        "start": 0,
+        "wait": 0
+      },
+      {
+        "job": "c",
+        "worker": 1,
+        "start": 3,
+        "wait": 2
+      }
+    ]
+  },
+  {
+    "name": "no arrivals",
+    "input": {
+      "workers": 1,
+      "jobs": []
+    },
+    "expected": []
+  },
+  {
+    "name": "no pool",
+    "input": {
+      "workers": 0,
+      "jobs": []
+    },
+    "error": "positive"
+  }
+]

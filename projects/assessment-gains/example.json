@@ -1,0 +1,29 @@
+{
+  "scores": [
+    {
+      "learner": "A",
+      "phase": "pre",
+      "score": 3
+    },
+    {
+      "learner": "A",
+      "phase": "post",
+      "score": 7
+    },
+    {
+      "learner": "B",
+      "phase": "pre",
+      "score": 8
+    },
+    {
+      "learner": "C",
+      "phase": "pre",
+      "score": 5
+    },
+    {
+      "learner": "C",
+      "phase": "post",
+      "score": 4
+    }
+  ]
+}

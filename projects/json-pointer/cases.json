@@ -1,0 +1,53 @@
+[
+  {
+    "name": "escapes and missing values",
+    "input": {
+      "document": {
+        "a/b": [
+          {
+            "~": null
+          }
+        ]
+      },
+      "pointers": [
+        "/a~1b/0/~0",
+        "/a~1b/01"
+      ]
+    },
+    "expected": [
+      {
+        "pointer": "/a~1b/0/~0",
+        "value": null
+      },
+      {
+        "pointer": "/a~1b/01",
+        "missing": true
+      }
+    ]
+  },
+  {
+    "name": "root",
+    "input": {
+      "document": [],
+      "pointers": [
+        ""
+      ]
+    },
+    "expected": [
+      {
+        "pointer": "",
+        "value": []
+      }
+    ]
+  },
+  {
+    "name": "invalid escape",
+    "input": {
+      "document": {},
+      "pointers": [
+        "/~3"
+      ]
+    },
+    "error": "invalid pointer"
+  }
+]

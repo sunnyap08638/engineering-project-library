@@ -1,0 +1,107 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "updates": [
+        {
+          "ticket": "x",
+          "t": 0,
+          "status": "open"
+        },
+        {
+          "ticket": "x",
+          "t": 1,
+          "status": "closed"
+        },
+        {
+          "ticket": "x",
+          "t": 2,
+          "status": "open"
+        },
+        {
+          "ticket": "x",
+          "t": 3,
+          "status": "open"
+        },
+        {
+          "ticket": "y",
+          "t": 1,
+          "status": "open"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "ticket": "x",
+        "reopens": 1
+      },
+      {
+        "ticket": "y",
+        "reopens": 0
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "updates": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "updates": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "updates": [
+        {
+          "ticket": "y",
+          "t": 1,
+          "status": "open"
+        },
+        {
+          "ticket": "x",
+          "t": 3,
+          "status": "open"
+        },
+        {
+          "ticket": "x",
+          "t": 2,
+          "status": "open"
+        },
+        {
+          "ticket": "x",
+          "t": 1,
+          "status": "closed"
+        },
+        {
+          "ticket": "x",
+          "t": 0,
+          "status": "open"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "ticket": "x",
+        "reopens": 1
+      },
+      {
+        "ticket": "y",
+        "reopens": 0
+      }
+    ]
+  }
+]

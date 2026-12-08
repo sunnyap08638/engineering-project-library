@@ -1,0 +1,48 @@
+[
+  {
+    "name": "mixed and absent",
+    "input": {
+      "records": [
+        {
+          "a": 1,
+          "b": null
+        },
+        {
+          "a": true
+        },
+        {}
+      ]
+    },
+    "expected": {
+      "a": {
+        "types": {
+          "integer": 1,
+          "boolean": 1
+        },
+        "missing": 1
+      },
+      "b": {
+        "types": {
+          "null": 1
+        },
+        "missing": 2
+      }
+    }
+  },
+  {
+    "name": "no records",
+    "input": {
+      "records": []
+    },
+    "expected": {}
+  },
+  {
+    "name": "scalar row",
+    "input": {
+      "records": [
+        3
+      ]
+    },
+    "error": "object record"
+  }
+]

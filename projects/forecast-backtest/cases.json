@@ -1,0 +1,42 @@
+[
+  {
+    "name": "past values only",
+    "input": {
+      "window": 2,
+      "series": [
+        2,
+        4,
+        8,
+        6
+      ]
+    },
+    "expected": {
+      "forecasts": [
+        3,
+        6
+      ],
+      "mae": 2.5
+    }
+  },
+  {
+    "name": "insufficient history",
+    "input": {
+      "window": 2,
+      "series": [
+        3
+      ]
+    },
+    "expected": {
+      "forecasts": [],
+      "mae": null
+    }
+  },
+  {
+    "name": "invalid width",
+    "input": {
+      "window": 0,
+      "series": []
+    },
+    "error": "positive"
+  }
+]

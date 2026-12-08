@@ -1,0 +1,8 @@
+{
+  "documents": {
+    "A": "red red",
+    "B": "red blue",
+    "C": "green"
+  },
+  "query": "RED"
+}

@@ -1,0 +1,30 @@
+{
+  "videos": [
+    {
+      "video": "v",
+      "duration": 20
+    }
+  ],
+  "events": [
+    {
+      "video": "v",
+      "session": "a",
+      "position": 2
+    },
+    {
+      "video": "v",
+      "session": "a",
+      "position": 20
+    },
+    {
+      "video": "v",
+      "session": "b",
+      "position": 10
+    },
+    {
+      "video": "v",
+      "session": "c",
+      "position": 3
+    }
+  ]
+}

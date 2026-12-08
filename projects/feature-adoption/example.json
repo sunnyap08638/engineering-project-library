@@ -1,0 +1,32 @@
+{
+  "accounts": [
+    {
+      "account": "A"
+    },
+    {
+      "account": "B"
+    }
+  ],
+  "features": [
+    {
+      "feature": "chat"
+    },
+    {
+      "feature": "search"
+    }
+  ],
+  "events": [
+    {
+      "account": "A",
+      "feature": "chat"
+    },
+    {
+      "account": "A",
+      "feature": "chat"
+    },
+    {
+      "account": "A",
+      "feature": "beta"
+    }
+  ]
+}

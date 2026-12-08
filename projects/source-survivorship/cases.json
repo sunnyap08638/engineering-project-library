@@ -1,0 +1,117 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "records": [
+        {
+          "entity": "A",
+          "record": "r2",
+          "priority": 1,
+          "t": 4,
+          "value": "old"
+        },
+        {
+          "entity": "A",
+          "record": "r3",
+          "priority": 2,
+          "t": 9,
+          "value": "new"
+        },
+        {
+          "entity": "A",
+          "record": "r1",
+          "priority": 1,
+          "t": 4,
+          "value": "winner"
+        },
+        {
+          "entity": "B",
+          "record": "r4",
+          "priority": 1,
+          "t": 2,
+          "value": "other"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "entity": "A",
+        "record": "r1",
+        "value": "winner"
+      },
+      {
+        "entity": "B",
+        "record": "r4",
+        "value": "other"
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "records": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "records": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "records": [
+        {
+          "entity": "B",
+          "record": "r4",
+          "priority": 1,
+          "t": 2,
+          "value": "other"
+        },
+        {
+          "entity": "A",
+          "record": "r1",
+          "priority": 1,
+          "t": 4,
+          "value": "winner"
+        },
+        {
+          "entity": "A",
+          "record": "r3",
+          "priority": 2,
+          "t": 9,
+          "value": "new"
+        },
+        {
+          "entity": "A",
+          "record": "r2",
+          "priority": 1,
+          "t": 4,
+          "value": "old"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "entity": "A",
+        "record": "r1",
+        "value": "winner"
+      },
+      {
+        "entity": "B",
+        "record": "r4",
+        "value": "other"
+      }
+    ]
+  }
+]

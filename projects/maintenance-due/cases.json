@@ -1,0 +1,130 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "assets": [
+        {
+          "asset": "A",
+          "hours": 70,
+          "interval": 20
+        },
+        {
+          "asset": "B",
+          "hours": 10,
+          "interval": 10
+        },
+        {
+          "asset": "C",
+          "hours": 16,
+          "interval": 10
+        }
+      ],
+      "service": [
+        {
+          "asset": "A",
+          "hours": 10
+        },
+        {
+          "asset": "A",
+          "hours": 45
+        },
+        {
+          "asset": "C",
+          "hours": 9
+        }
+      ]
+    },
+    "expected": [
+      {
+        "asset": "A",
+        "overdue_hours": 5
+      },
+      {
+        "asset": "B",
+        "overdue_hours": 0
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "assets": [],
+      "service": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "assets": [
+        {}
+      ],
+      "service": [
+        {
+          "asset": "A",
+          "hours": 10
+        },
+        {
+          "asset": "A",
+          "hours": 45
+        },
+        {
+          "asset": "C",
+          "hours": 9
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "assets": [
+        {
+          "asset": "C",
+          "hours": 16,
+          "interval": 10
+        },
+        {
+          "asset": "B",
+          "hours": 10,
+          "interval": 10
+        },
+        {
+          "asset": "A",
+          "hours": 70,
+          "interval": 20
+        }
+      ],
+      "service": [
+        {
+          "asset": "C",
+          "hours": 9
+        },
+        {
+          "asset": "A",
+          "hours": 45
+        },
+        {
+          "asset": "A",
+          "hours": 10
+        }
+      ]
+    },
+    "expected": [
+      {
+        "asset": "A",
+        "overdue_hours": 5
+      },
+      {
+        "asset": "B",
+        "overdue_hours": 0
+      }
+    ]
+  }
+]

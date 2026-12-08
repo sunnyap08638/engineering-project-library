@@ -1,0 +1,12 @@
+{
+  "id": "stockout-spells",
+  "title": "Stockout Episode Tracker",
+  "bullet": "Identifies consecutive zero-stock observations and reports the start and length of each daily stockout.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "inventory analytics",
+    "stockouts"
+  ],
+  "category": "Manufacturing and logistics"
+}

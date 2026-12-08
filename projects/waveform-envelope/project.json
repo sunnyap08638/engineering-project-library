@@ -1,0 +1,12 @@
+{
+  "id": "waveform-envelope",
+  "title": "Audio Waveform Envelope",
+  "bullet": "Reduces sample data to per-window minimum, maximum and RMS amplitudes for waveform previews.",
+  "tags": [
+    "Python",
+    "digital audio",
+    "waveform",
+    "signal processing"
+  ],
+  "category": "Media, geometry and model evaluation"
+}

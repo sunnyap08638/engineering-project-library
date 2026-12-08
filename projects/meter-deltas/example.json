@@ -1,0 +1,24 @@
+{
+  "readings": [
+    {
+      "meter": "A",
+      "t": 0,
+      "reading": 10
+    },
+    {
+      "meter": "A",
+      "t": 1,
+      "reading": 15
+    },
+    {
+      "meter": "A",
+      "t": 2,
+      "reading": 2
+    },
+    {
+      "meter": "A",
+      "t": 3,
+      "reading": 3
+    }
+  ]
+}

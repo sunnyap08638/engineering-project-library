@@ -1,0 +1,73 @@
+[
+  {
+    "name": "full holdout",
+    "input": {
+      "test_percent": 100,
+      "seed": "s",
+      "items": [
+        [
+          "c",
+          "x"
+        ],
+        [
+          "a",
+          "x"
+        ],
+        [
+          "b",
+          "y"
+        ]
+      ]
+    },
+    "expected": {
+      "train": [],
+      "test": [
+        "a",
+        "b",
+        "c"
+      ]
+    }
+  },
+  {
+    "name": "small strata round down",
+    "input": {
+      "test_percent": 50,
+      "seed": "s",
+      "items": [
+        [
+          "a",
+          "x"
+        ],
+        [
+          "b",
+          "y"
+        ]
+      ]
+    },
+    "expected": {
+      "train": [
+        "a",
+        "b"
+      ],
+      "test": []
+    }
+  },
+  {
+    "name": "leakage from duplicate IDs",
+    "input": {
+      "test_percent": 50,
+      "seed": "s",
+      "items": [
+        [
+          "a",
+          "x"
+        ],
+        [
+          "a",
+          "y"
+        ]
+      ]
+    },
+    "error": "duplicate"
+  }
+]

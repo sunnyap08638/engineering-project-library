@@ -1,0 +1,10 @@
+{
+  "members": {
+    "member": "TEXT",
+    "month": "INTEGER"
+  },
+  "activity": {
+    "member": "TEXT",
+    "month": "INTEGER"
+  }
+}

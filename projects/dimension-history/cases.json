@@ -1,0 +1,117 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "history": [
+        {
+          "entity": "x",
+          "t": 1,
+          "value": "red"
+        },
+        {
+          "entity": "x",
+          "t": 2,
+          "value": "red"
+        },
+        {
+          "entity": "x",
+          "t": 3,
+          "value": "blue"
+        },
+        {
+          "entity": "x",
+          "t": 4,
+          "value": "red"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "entity": "x",
+        "value": "red",
+        "valid_from": 1,
+        "valid_until": 3
+      },
+      {
+        "entity": "x",
+        "value": "blue",
+        "valid_from": 3,
+        "valid_until": 4
+      },
+      {
+        "entity": "x",
+        "value": "red",
+        "valid_from": 4,
+        "valid_until": null
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "history": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "history": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "history": [
+        {
+          "entity": "x",
+          "t": 4,
+          "value": "red"
+        },
+        {
+          "entity": "x",
+          "t": 3,
+          "value": "blue"
+        },
+        {
+          "entity": "x",
+          "t": 2,
+          "value": "red"
+        },
+        {
+          "entity": "x",
+          "t": 1,
+          "value": "red"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "entity": "x",
+        "value": "red",
+        "valid_from": 1,
+        "valid_until": 3
+      },
+      {
+        "entity": "x",
+        "value": "blue",
+        "valid_from": 3,
+        "valid_until": 4
+      },
+      {
+        "entity": "x",
+        "value": "red",
+        "valid_from": 4,
+        "valid_until": null
+      }
+    ]
+  }
+]

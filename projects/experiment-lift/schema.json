@@ -1,0 +1,6 @@
+{
+  "participants": {
+    "arm": "TEXT",
+    "converted": "INTEGER"
+  }
+}

@@ -1,0 +1,111 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "moves": [
+        {
+          "work_order": "A",
+          "stage": "cut",
+          "t": 0
+        },
+        {
+          "work_order": "A",
+          "stage": "pack",
+          "t": 3
+        },
+        {
+          "work_order": "A",
+          "stage": "done",
+          "t": 7
+        },
+        {
+          "work_order": "B",
+          "stage": "cut",
+          "t": 2
+        },
+        {
+          "work_order": "B",
+          "stage": "done",
+          "t": 8
+        }
+      ]
+    },
+    "expected": [
+      {
+        "stage": "cut",
+        "observations": 2,
+        "total_time": 9
+      },
+      {
+        "stage": "pack",
+        "observations": 1,
+        "total_time": 4
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "moves": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "moves": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "moves": [
+        {
+          "work_order": "B",
+          "stage": "done",
+          "t": 8
+        },
+        {
+          "work_order": "B",
+          "stage": "cut",
+          "t": 2
+        },
+        {
+          "work_order": "A",
+          "stage": "done",
+          "t": 7
+        },
+        {
+          "work_order": "A",
+          "stage": "pack",
+          "t": 3
+        },
+        {
+          "work_order": "A",
+          "stage": "cut",
+          "t": 0
+        }
+      ]
+    },
+    "expected": [
+      {
+        "stage": "cut",
+        "observations": 2,
+        "total_time": 9
+      },
+      {
+        "stage": "pack",
+        "observations": 1,
+        "total_time": 4
+      }
+    ]
+  }
+]

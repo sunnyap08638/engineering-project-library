@@ -1,0 +1,168 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "plans": [
+        {
+          "item": "A",
+          "planned": 3
+        },
+        {
+          "item": "B",
+          "planned": 5
+        },
+        {
+          "item": "C",
+          "planned": 6
+        },
+        {
+          "item": "D",
+          "planned": 8
+        }
+      ],
+      "releases": [
+        {
+          "item": "A",
+          "day": 4
+        },
+        {
+          "item": "A",
+          "day": 7
+        },
+        {
+          "item": "B",
+          "day": 4
+        },
+        {
+          "item": "C",
+          "day": 6
+        }
+      ]
+    },
+    "expected": [
+      {
+        "item": "A",
+        "delta_days": 1,
+        "status": "late"
+      },
+      {
+        "item": "B",
+        "delta_days": -1,
+        "status": "early"
+      },
+      {
+        "item": "C",
+        "delta_days": 0,
+        "status": "on time"
+      },
+      {
+        "item": "D",
+        "delta_days": null,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "plans": [],
+      "releases": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "plans": [
+        {}
+      ],
+      "releases": [
+        {
+          "item": "A",
+          "day": 4
+        },
+        {
+          "item": "A",
+          "day": 7
+        },
+        {
+          "item": "B",
+          "day": 4
+        },
+        {
+          "item": "C",
+          "day": 6
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "plans": [
+        {
+          "item": "D",
+          "planned": 8
+        },
+        {
+          "item": "C",
+          "planned": 6
+        },
+        {
+          "item": "B",
+          "planned": 5
+        },
+        {
+          "item": "A",
+          "planned": 3
+        }
+      ],
+      "releases": [
+        {
+          "item": "C",
+          "day": 6
+        },
+        {
+          "item": "B",
+          "day": 4
+        },
+        {
+          "item": "A",
+          "day": 7
+        },
+        {
+          "item": "A",
+          "day": 4
+        }
+      ]
+    },
+    "expected": [
+      {
+        "item": "A",
+        "delta_days": 1,
+        "status": "late"
+      },
+      {
+        "item": "B",
+        "delta_days": -1,
+        "status": "early"
+      },
+      {
+        "item": "C",
+        "delta_days": 0,
+        "status": "on time"
+      },
+      {
+        "item": "D",
+        "delta_days": null,
+        "status": "pending"
+      }
+    ]
+  }
+]

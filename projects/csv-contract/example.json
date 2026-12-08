@@ -1,0 +1,15 @@
+{
+  "columns": [
+    {
+      "name": "name",
+      "required": true,
+      "type": "text"
+    },
+    {
+      "name": "qty",
+      "required": true,
+      "type": "integer"
+    }
+  ],
+  "csv": "name,qty\n\"A,B\",2\nwidget,no\n,5\n"
+}

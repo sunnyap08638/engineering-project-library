@@ -1,0 +1,11 @@
+{
+  "id": "sprite-packing",
+  "title": "Sprite Atlas Shelf Packer",
+  "bullet": "Places ordered sprite rectangles on shelves within a fixed atlas width and reports coordinates and used height.",
+  "tags": [
+    "Python",
+    "game development",
+    "texture atlas"
+  ],
+  "category": "Media, geometry and model evaluation"
+}

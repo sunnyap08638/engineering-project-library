@@ -1,0 +1,28 @@
+{
+  "incidents": [
+    {
+      "incident": "A",
+      "service": "web",
+      "start": 0,
+      "stop": 10
+    },
+    {
+      "incident": "B",
+      "service": "web",
+      "start": 4,
+      "stop": 12
+    },
+    {
+      "incident": "C",
+      "service": "web",
+      "start": 12,
+      "stop": 14
+    },
+    {
+      "incident": "D",
+      "service": "db",
+      "start": 5,
+      "stop": 7
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "name": "substitution and insertion",
+    "input": {
+      "query": "cart",
+      "candidates": [
+        "cat",
+        "dart",
+        "cart",
+        "cat"
+      ]
+    },
+    "expected": [
+      {
+        "word": "cart",
+        "distance": 0
+      },
+      {
+        "word": "cat",
+        "distance": 1
+      },
+      {
+        "word": "dart",
+        "distance": 1
+      }
+    ]
+  },
+  {
+    "name": "empty query",
+    "input": {
+      "query": "",
+      "candidates": [
+        "ab"
+      ]
+    },
+    "expected": [
+      {
+        "word": "ab",
+        "distance": 2
+      }
+    ]
+  },
+  {
+    "name": "empty catalog",
+    "input": {
+      "query": "hi",
+      "candidates": []
+    },
+    "expected": []
+  }
+]

@@ -1,0 +1,156 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "orders": [
+        {
+          "assembly": "kit",
+          "qty": 2
+        }
+      ],
+      "components": [
+        {
+          "assembly": "kit",
+          "component": "base",
+          "qty": 2
+        },
+        {
+          "assembly": "base",
+          "component": "bolt",
+          "qty": 3
+        },
+        {
+          "assembly": "kit",
+          "component": "bolt",
+          "qty": 1
+        },
+        {
+          "assembly": "kit",
+          "component": "cap",
+          "qty": 1
+        }
+      ]
+    },
+    "expected": [
+      {
+        "part": "bolt",
+        "units": 14
+      },
+      {
+        "part": "cap",
+        "units": 2
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "orders": [],
+      "components": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "orders": [
+        {}
+      ],
+      "components": [
+        {
+          "assembly": "kit",
+          "component": "base",
+          "qty": 2
+        },
+        {
+          "assembly": "base",
+          "component": "bolt",
+          "qty": 3
+        },
+        {
+          "assembly": "kit",
+          "component": "bolt",
+          "qty": 1
+        },
+        {
+          "assembly": "kit",
+          "component": "cap",
+          "qty": 1
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "cyclic BOM",
+    "input": {
+      "orders": [
+        {
+          "assembly": "a",
+          "qty": 1
+        }
+      ],
+      "components": [
+        {
+          "assembly": "a",
+          "component": "b",
+          "qty": 1
+        },
+        {
+          "assembly": "b",
+          "component": "a",
+          "qty": 1
+        }
+      ]
+    },
+    "error": "cyclic assembly"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "orders": [
+        {
+          "assembly": "kit",
+          "qty": 2
+        }
+      ],
+      "components": [
+        {
+          "assembly": "kit",
+          "component": "cap",
+          "qty": 1
+        },
+        {
+          "assembly": "kit",
+          "component": "bolt",
+          "qty": 1
+        },
+        {
+          "assembly": "base",
+          "component": "bolt",
+          "qty": 3
+        },
+        {
+          "assembly": "kit",
+          "component": "base",
+          "qty": 2
+        }
+      ]
+    },
+    "expected": [
+      {
+        "part": "bolt",
+        "units": 14
+      },
+      {
+        "part": "cap",
+        "units": 2
+      }
+    ]
+  }
+]

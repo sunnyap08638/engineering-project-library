@@ -1,0 +1,11 @@
+{
+  "tickets": {
+    "ticket": "TEXT",
+    "opened": "INTEGER"
+  },
+  "messages": {
+    "ticket": "TEXT",
+    "t": "INTEGER",
+    "kind": "TEXT"
+  }
+}

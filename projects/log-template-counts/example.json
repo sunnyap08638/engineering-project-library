@@ -1,0 +1,24 @@
+{
+  "events": [
+    {
+      "template": "A",
+      "period": "before"
+    },
+    {
+      "template": "A",
+      "period": "after"
+    },
+    {
+      "template": "A",
+      "period": "after"
+    },
+    {
+      "template": "B",
+      "period": "after"
+    },
+    {
+      "template": "C",
+      "period": "before"
+    }
+  ]
+}

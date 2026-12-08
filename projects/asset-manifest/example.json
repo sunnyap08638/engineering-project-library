@@ -1,0 +1,12 @@
+{
+  "before": {
+    "a": "x",
+    "b": "gone",
+    "c": "keep"
+  },
+  "after": {
+    "a": "y",
+    "c": "keep",
+    "d": "new"
+  }
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "requests": [
+        {
+          "endpoint": "/feed",
+          "ms": 8
+        },
+        {
+          "endpoint": "/feed",
+          "ms": 1
+        },
+        {
+          "endpoint": "/feed",
+          "ms": 3
+        },
+        {
+          "endpoint": "/feed",
+          "ms": 4
+        },
+        {
+          "endpoint": "/ping",
+          "ms": 2
+        }
+      ]
+    },
+    "expected": [
+      {
+        "endpoint": "/feed",
+        "p50": 3,
+        "p95": 8
+      },
+      {
+        "endpoint": "/ping",
+        "p50": 2,
+        "p95": 2
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "requests": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "requests": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "requests": [
+        {
+          "endpoint": "/ping",
+          "ms": 2
+        },
+        {
+          "endpoint": "/feed",
+          "ms": 4
+        },
+        {
+          "endpoint": "/feed",
+          "ms": 3
+        },
+        {
+          "endpoint": "/feed",
+          "ms": 1
+        },
+        {
+          "endpoint": "/feed",
+          "ms": 8
+        }
+      ]
+    },
+    "expected": [
+      {
+        "endpoint": "/feed",
+        "p50": 3,
+        "p95": 8
+      },
+      {
+        "endpoint": "/ping",
+        "p50": 2,
+        "p95": 2
+      }
+    ]
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "name": "mixed suite",
+    "input": {
+      "xml": "<testsuite><testcase name=\"a\"/><testcase name=\"b\"><failure/></testcase><testcase name=\"c\"><skipped/></testcase></testsuite>"
+    },
+    "expected": {
+      "counts": {
+        "passed": 1,
+        "failed": 1,
+        "errored": 0,
+        "skipped": 1
+      },
+      "problems": [
+        "b"
+      ]
+    }
+  },
+  {
+    "name": "empty suite",
+    "input": {
+      "xml": "<testsuite/>"
+    },
+    "expected": {
+      "counts": {
+        "passed": 0,
+        "failed": 0,
+        "errored": 0,
+        "skipped": 0
+      },
+      "problems": []
+    }
+  },
+  {
+    "name": "broken XML",
+    "input": {
+      "xml": "<a>"
+    },
+    "error": "invalid XML"
+  }
+]

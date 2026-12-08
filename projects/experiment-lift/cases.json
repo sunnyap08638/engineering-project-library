@@ -1,0 +1,97 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "participants": [
+        {
+          "arm": "control",
+          "converted": 1
+        },
+        {
+          "arm": "control",
+          "converted": 0
+        },
+        {
+          "arm": "variant",
+          "converted": 1
+        },
+        {
+          "arm": "variant",
+          "converted": 1
+        }
+      ]
+    },
+    "expected": [
+      {
+        "arm": "control",
+        "n": 2,
+        "pct": 50,
+        "delta_points": 0
+      },
+      {
+        "arm": "variant",
+        "n": 2,
+        "pct": 100,
+        "delta_points": 50
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "participants": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "participants": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "participants": [
+        {
+          "arm": "variant",
+          "converted": 1
+        },
+        {
+          "arm": "variant",
+          "converted": 1
+        },
+        {
+          "arm": "control",
+          "converted": 0
+        },
+        {
+          "arm": "control",
+          "converted": 1
+        }
+      ]
+    },
+    "expected": [
+      {
+        "arm": "control",
+        "n": 2,
+        "pct": 50,
+        "delta_points": 0
+      },
+      {
+        "arm": "variant",
+        "n": 2,
+        "pct": 100,
+        "delta_points": 50
+      }
+    ]
+  }
+]

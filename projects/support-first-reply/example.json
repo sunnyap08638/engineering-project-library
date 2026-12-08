@@ -1,0 +1,34 @@
+{
+  "tickets": [
+    {
+      "ticket": "A",
+      "opened": 4
+    },
+    {
+      "ticket": "B",
+      "opened": 8
+    }
+  ],
+  "messages": [
+    {
+      "ticket": "A",
+      "t": 2,
+      "kind": "agent_reply"
+    },
+    {
+      "ticket": "A",
+      "t": 5,
+      "kind": "note"
+    },
+    {
+      "ticket": "A",
+      "t": 9,
+      "kind": "agent_reply"
+    },
+    {
+      "ticket": "A",
+      "t": 11,
+      "kind": "agent_reply"
+    }
+  ]
+}

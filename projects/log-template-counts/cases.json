@@ -1,0 +1,105 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "events": [
+        {
+          "template": "A",
+          "period": "before"
+        },
+        {
+          "template": "A",
+          "period": "after"
+        },
+        {
+          "template": "A",
+          "period": "after"
+        },
+        {
+          "template": "B",
+          "period": "after"
+        },
+        {
+          "template": "C",
+          "period": "before"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "template": "A",
+        "prior": 1,
+        "recent": 2,
+        "increase": 1
+      },
+      {
+        "template": "B",
+        "prior": 0,
+        "recent": 1,
+        "increase": 1
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "events": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "events": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "events": [
+        {
+          "template": "C",
+          "period": "before"
+        },
+        {
+          "template": "B",
+          "period": "after"
+        },
+        {
+          "template": "A",
+          "period": "after"
+        },
+        {
+          "template": "A",
+          "period": "after"
+        },
+        {
+          "template": "A",
+          "period": "before"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "template": "A",
+        "prior": 1,
+        "recent": 2,
+        "increase": 1
+      },
+      {
+        "template": "B",
+        "prior": 0,
+        "recent": 1,
+        "increase": 1
+      }
+    ]
+  }
+]

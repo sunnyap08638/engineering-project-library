@@ -1,0 +1,12 @@
+{
+  "id": "dock-turnaround",
+  "title": "Dock Turnaround Breakdown",
+  "bullet": "Separates yard waiting time from loading time and ranks docks by average turnaround.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "logistics",
+    "dock scheduling"
+  ],
+  "category": "Manufacturing and logistics"
+}

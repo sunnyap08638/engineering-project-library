@@ -1,0 +1,7 @@
+{
+  "history": {
+    "entity": "TEXT",
+    "t": "INTEGER",
+    "value": "TEXT"
+  }
+}

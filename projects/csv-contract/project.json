@@ -1,0 +1,12 @@
+{
+  "id": "csv-contract",
+  "title": "CSV Contract Validator",
+  "bullet": "Validates CSV headers, required values and integer fields and reports failing record numbers.",
+  "tags": [
+    "Python",
+    "CSV",
+    "data validation",
+    "ingestion"
+  ],
+  "category": "Developer tools and data formats"
+}

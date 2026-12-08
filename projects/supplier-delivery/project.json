@@ -1,0 +1,12 @@
+{
+  "id": "supplier-delivery",
+  "title": "Supplier Delivery Scorecard",
+  "bullet": "Scores vendors on on-time deliveries and positive lateness across completed shipments.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "procurement",
+    "supplier performance"
+  ],
+  "category": "Commerce and accounting"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "transit-shortest-path",
+  "title": "Transit Route Pathfinder",
+  "bullet": "Finds a minimum-duration route through a directed transit graph using Dijkstra's algorithm.",
+  "tags": [
+    "Python",
+    "graph algorithms",
+    "shortest path",
+    "routing"
+  ],
+  "category": "Algorithms and optimization"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "grid-wavefront",
+  "title": "Warehouse Aisle Distance Map",
+  "bullet": "Computes the shortest walkable distance from any loading dock to every aisle cell.",
+  "tags": [
+    "Python",
+    "breadth first search",
+    "warehouse layout"
+  ],
+  "category": "Algorithms and optimization"
+}

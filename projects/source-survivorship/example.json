@@ -1,0 +1,32 @@
+{
+  "records": [
+    {
+      "entity": "A",
+      "record": "r2",
+      "priority": 1,
+      "t": 4,
+      "value": "old"
+    },
+    {
+      "entity": "A",
+      "record": "r3",
+      "priority": 2,
+      "t": 9,
+      "value": "new"
+    },
+    {
+      "entity": "A",
+      "record": "r1",
+      "priority": 1,
+      "t": 4,
+      "value": "winner"
+    },
+    {
+      "entity": "B",
+      "record": "r4",
+      "priority": 1,
+      "t": 2,
+      "value": "other"
+    }
+  ]
+}

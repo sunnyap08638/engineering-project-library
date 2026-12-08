@@ -1,0 +1,113 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "checks": [
+        {
+          "station": "cut",
+          "unit": "u1",
+          "attempt": 2,
+          "passed": 1
+        },
+        {
+          "station": "cut",
+          "unit": "u1",
+          "attempt": 1,
+          "passed": 0
+        },
+        {
+          "station": "cut",
+          "unit": "u2",
+          "attempt": 1,
+          "passed": 1
+        },
+        {
+          "station": "pack",
+          "unit": "u1",
+          "attempt": 1,
+          "passed": 1
+        }
+      ]
+    },
+    "expected": [
+      {
+        "station": "cut",
+        "units": 2,
+        "passed": 1,
+        "yield_pct": 50
+      },
+      {
+        "station": "pack",
+        "units": 1,
+        "passed": 1,
+        "yield_pct": 100
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "checks": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "checks": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "checks": [
+        {
+          "station": "pack",
+          "unit": "u1",
+          "attempt": 1,
+          "passed": 1
+        },
+        {
+          "station": "cut",
+          "unit": "u2",
+          "attempt": 1,
+          "passed": 1
+        },
+        {
+          "station": "cut",
+          "unit": "u1",
+          "attempt": 1,
+          "passed": 0
+        },
+        {
+          "station": "cut",
+          "unit": "u1",
+          "attempt": 2,
+          "passed": 1
+        }
+      ]
+    },
+    "expected": [
+      {
+        "station": "cut",
+        "units": 2,
+        "passed": 1,
+        "yield_pct": 50
+      },
+      {
+        "station": "pack",
+        "units": 1,
+        "passed": 1,
+        "yield_pct": 100
+      }
+    ]
+  }
+]

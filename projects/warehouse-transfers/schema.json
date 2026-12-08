@@ -1,0 +1,8 @@
+{
+  "moves": {
+    "origin": "TEXT",
+    "destination": "TEXT",
+    "sku": "TEXT",
+    "units": "INTEGER"
+  }
+}

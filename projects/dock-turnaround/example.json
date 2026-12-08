@@ -1,0 +1,28 @@
+{
+  "visits": [
+    {
+      "dock": "A",
+      "arrival": 0,
+      "load_start": 4,
+      "departure": 9
+    },
+    {
+      "dock": "A",
+      "arrival": 10,
+      "load_start": 12,
+      "departure": 17
+    },
+    {
+      "dock": "B",
+      "arrival": 0,
+      "load_start": 1,
+      "departure": 5
+    },
+    {
+      "dock": "Z",
+      "arrival": 3,
+      "load_start": 1,
+      "departure": 8
+    }
+  ]
+}

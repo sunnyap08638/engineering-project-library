@@ -1,0 +1,7 @@
+{
+  "moves": {
+    "work_order": "TEXT",
+    "stage": "TEXT",
+    "t": "INTEGER"
+  }
+}

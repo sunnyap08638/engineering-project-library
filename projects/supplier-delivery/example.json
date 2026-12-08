@@ -1,0 +1,19 @@
+{
+  "deliveries": [
+    {
+      "vendor": "V1",
+      "promised": 4,
+      "actual": 5
+    },
+    {
+      "vendor": "V1",
+      "promised": 7,
+      "actual": 6
+    },
+    {
+      "vendor": "V2",
+      "promised": 2,
+      "actual": 2
+    }
+  ]
+}

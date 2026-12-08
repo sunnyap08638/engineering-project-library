@@ -1,0 +1,66 @@
+[
+  {
+    "name": "cycle avoided",
+    "input": {
+      "sites": [
+        "a",
+        "b",
+        "c"
+      ],
+      "links": [
+        [
+          5,
+          "a",
+          "c"
+        ],
+        [
+          2,
+          "b",
+          "c"
+        ],
+        [
+          1,
+          "a",
+          "b"
+        ]
+      ]
+    },
+    "expected": {
+      "cost": 3,
+      "links": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "one site",
+    "input": {
+      "sites": [
+        "a"
+      ],
+      "links": []
+    },
+    "expected": {
+      "cost": 0,
+      "links": []
+    }
+  },
+  {
+    "name": "disconnected",
+    "input": {
+      "sites": [
+        "a",
+        "b"
+      ],
+      "links": []
+    },
+    "error": "disconnected"
+  }
+]

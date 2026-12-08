@@ -1,0 +1,10 @@
+{
+  "devices": {
+    "device": "TEXT",
+    "cadence": "INTEGER"
+  },
+  "samples": {
+    "device": "TEXT",
+    "t": "INTEGER"
+  }
+}

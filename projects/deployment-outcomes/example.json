@@ -1,0 +1,19 @@
+{
+  "deploys": [
+    {
+      "service": "api",
+      "outcome": "failed",
+      "minutes": 8
+    },
+    {
+      "service": "api",
+      "outcome": "ok",
+      "minutes": 4
+    },
+    {
+      "service": "db",
+      "outcome": "failed",
+      "minutes": 2
+    }
+  ]
+}

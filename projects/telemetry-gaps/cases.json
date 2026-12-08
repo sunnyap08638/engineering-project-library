@@ -1,0 +1,116 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "devices": [
+        {
+          "device": "a",
+          "cadence": 5
+        }
+      ],
+      "samples": [
+        {
+          "device": "a",
+          "t": 12
+        },
+        {
+          "device": "a",
+          "t": 5
+        },
+        {
+          "device": "a",
+          "t": 0
+        },
+        {
+          "device": "a",
+          "t": 5
+        }
+      ]
+    },
+    "expected": [
+      {
+        "device": "a",
+        "gap_start": 5,
+        "gap_end": 12,
+        "seconds": 7
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "devices": [],
+      "samples": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "devices": [
+        {}
+      ],
+      "samples": [
+        {
+          "device": "a",
+          "t": 12
+        },
+        {
+          "device": "a",
+          "t": 5
+        },
+        {
+          "device": "a",
+          "t": 0
+        },
+        {
+          "device": "a",
+          "t": 5
+        }
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "devices": [
+        {
+          "device": "a",
+          "cadence": 5
+        }
+      ],
+      "samples": [
+        {
+          "device": "a",
+          "t": 5
+        },
+        {
+          "device": "a",
+          "t": 0
+        },
+        {
+          "device": "a",
+          "t": 5
+        },
+        {
+          "device": "a",
+          "t": 12
+        }
+      ]
+    },
+    "expected": [
+      {
+        "device": "a",
+        "gap_start": 5,
+        "gap_end": 12,
+        "seconds": 7
+      }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "devices": [
+    {
+      "device": "a",
+      "cadence": 5
+    }
+  ],
+  "samples": [
+    {
+      "device": "a",
+      "t": 12
+    },
+    {
+      "device": "a",
+      "t": 5
+    },
+    {
+      "device": "a",
+      "t": 0
+    },
+    {
+      "device": "a",
+      "t": 5
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "edit-timeline",
+  "title": "Video Edit Decision Timeline",
+  "bullet": "Converts source clip ranges into a continuous frame timeline and formats non-drop-frame timecodes.",
+  "tags": [
+    "Python",
+    "video editing",
+    "timecodes",
+    "post production"
+  ],
+  "category": "Media, geometry and model evaluation"
+}

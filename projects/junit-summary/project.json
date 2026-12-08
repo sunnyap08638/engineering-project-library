@@ -1,0 +1,12 @@
+{
+  "id": "junit-summary",
+  "title": "JUnit Result Summarizer",
+  "bullet": "Parses JUnit-style XML into passed, failed, errored and skipped case totals with failure names.",
+  "tags": [
+    "Python",
+    "JUnit",
+    "test automation",
+    "quality assurance"
+  ],
+  "category": "Developer tools and data formats"
+}

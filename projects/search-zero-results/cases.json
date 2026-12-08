@@ -1,0 +1,121 @@
+[
+  {
+    "name": "worked example",
+    "input": {
+      "searches": [
+        {
+          "session": "1",
+          "phrase": " Cap ",
+          "results": 0
+        },
+        {
+          "session": "1",
+          "phrase": "cap",
+          "results": 0
+        },
+        {
+          "session": "2",
+          "phrase": "CAP",
+          "results": 0
+        },
+        {
+          "session": "3",
+          "phrase": "cap",
+          "results": 1
+        },
+        {
+          "session": "4",
+          "phrase": "bolt",
+          "results": 0
+        },
+        {
+          "session": "4",
+          "phrase": " ",
+          "results": 0
+        }
+      ]
+    },
+    "expected": [
+      {
+        "term": "cap",
+        "failures": 3,
+        "sessions": 2
+      },
+      {
+        "term": "bolt",
+        "failures": 1,
+        "sessions": 1
+      }
+    ]
+  },
+  {
+    "name": "empty tables",
+    "input": {
+      "searches": []
+    },
+    "expected": []
+  },
+  {
+    "name": "missing table",
+    "input": {},
+    "error": "exactly the tables"
+  },
+  {
+    "name": "incomplete record",
+    "input": {
+      "searches": [
+        {}
+      ]
+    },
+    "error": "incorrect columns"
+  },
+  {
+    "name": "reordered rows",
+    "input": {
+      "searches": [
+        {
+          "session": "4",
+          "phrase": " ",
+          "results": 0
+        },
+        {
+          "session": "4",
+          "phrase": "bolt",
+          "results": 0
+        },
+        {
+          "session": "3",
+          "phrase": "cap",
+          "results": 1
+        },
+        {
+          "session": "2",
+          "phrase": "CAP",
+          "results": 0
+        },
+        {
+          "session": "1",
+          "phrase": "cap",
+          "results": 0
+        },
+        {
+          "session": "1",
+          "phrase": " Cap ",
+          "results": 0
+        }
+      ]
+    },
+    "expected": [
+      {
+        "term": "cap",
+        "failures": 3,
+        "sessions": 2
+      },
+      {
+        "term": "bolt",
+        "failures": 1,
+        "sessions": 1
+      }
+    ]
+  }
+]

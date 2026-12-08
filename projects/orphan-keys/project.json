@@ -1,0 +1,12 @@
+{
+  "id": "orphan-keys",
+  "title": "Reference Integrity Audit",
+  "bullet": "Reports child records whose parent keys are absent from a reference dataset.",
+  "tags": [
+    "SQL",
+    "SQLite",
+    "data quality",
+    "referential integrity"
+  ],
+  "category": "Data engineering and product analytics"
+}

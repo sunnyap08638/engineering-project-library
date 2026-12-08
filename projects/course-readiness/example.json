@@ -1,0 +1,37 @@
+{
+  "learners": [
+    {
+      "learner": "x"
+    }
+  ],
+  "courses": [
+    {
+      "course": "A"
+    },
+    {
+      "course": "B"
+    },
+    {
+      "course": "C"
+    },
+    {
+      "course": "D"
+    }
+  ],
+  "requires": [
+    {
+      "course": "B",
+      "prereq": "A"
+    },
+    {
+      "course": "C",
+      "prereq": "B"
+    }
+  ],
+  "passed": [
+    {
+      "learner": "x",
+      "course": "A"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "balances": {
+    "account": "TEXT",
+    "period": "INTEGER",
+    "cents": "INTEGER"
+  }
+}

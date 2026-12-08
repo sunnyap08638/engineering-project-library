@@ -1,0 +1,11 @@
+{
+  "id": "round-robin-cpu",
+  "title": "Round Robin CPU Scheduler",
+  "bullet": "Simulates preemptive CPU scheduling and reports completed time slices and per-task waiting time.",
+  "tags": [
+    "Python",
+    "operating systems",
+    "CPU scheduling"
+  ],
+  "category": "Backend and distributed systems"
+}

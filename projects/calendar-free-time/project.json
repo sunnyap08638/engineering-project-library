@@ -1,0 +1,11 @@
+{
+  "id": "calendar-free-time",
+  "title": "Shared Meeting Availability",
+  "bullet": "Finds common free intervals by clipping and merging attendees' busy times inside a search window.",
+  "tags": [
+    "Python",
+    "calendar scheduling",
+    "interval arithmetic"
+  ],
+  "category": "Applied computing and embedded systems"
+}

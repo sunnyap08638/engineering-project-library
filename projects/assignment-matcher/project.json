@@ -1,0 +1,11 @@
+{
+  "id": "assignment-matcher",
+  "title": "Volunteer Shift Matcher",
+  "bullet": "Assigns volunteers to eligible single-person shifts using augmenting paths to maximize filled shifts.",
+  "tags": [
+    "Python",
+    "bipartite matching",
+    "staff scheduling"
+  ],
+  "category": "Algorithms and optimization"
+}

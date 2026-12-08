@@ -1,0 +1,76 @@
+[
+  {
+    "name": "irregular spacing",
+    "input": {
+      "samples": [
+        [
+          0,
+          null
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          null
+        ],
+        [
+          5,
+          null
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          8,
+          null
+        ]
+      ]
+    },
+    "expected": [
+      null,
+      10,
+      12,
+      16,
+      18,
+      null
+    ]
+  },
+  {
+    "name": "no readings",
+    "input": {
+      "samples": [
+        [
+          1,
+          null
+        ],
+        [
+          3,
+          null
+        ]
+      ]
+    },
+    "expected": [
+      null,
+      null
+    ]
+  },
+  {
+    "name": "duplicate time",
+    "input": {
+      "samples": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    "error": "increase"
+  }
+]

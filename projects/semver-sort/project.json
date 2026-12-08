@@ -1,0 +1,11 @@
+{
+  "id": "semver-sort",
+  "title": "Semantic Version Precedence Sorter",
+  "bullet": "Sorts release identifiers by semantic version precedence, including mixed numeric and text prerelease identifiers.",
+  "tags": [
+    "Python",
+    "release management",
+    "semantic versioning"
+  ],
+  "category": "Developer tools and data formats"
+}
