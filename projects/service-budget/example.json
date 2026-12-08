@@ -1,0 +1,20 @@
+{
+  "target_percent": 95,
+  "windows": [
+    {
+      "service": "api",
+      "requests": 90,
+      "errors": 0
+    },
+    {
+      "service": "api",
+      "requests": 10,
+      "errors": 6
+    },
+    {
+      "service": "worker",
+      "requests": 20,
+      "errors": 1
+    }
+  ]
+}

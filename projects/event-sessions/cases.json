@@ -1,0 +1,90 @@
+[
+  {
+    "name": "unordered streams and idle gaps",
+    "input": {
+      "gap_seconds": 30,
+      "events": [
+        {
+          "user": "a",
+          "at": 80
+        },
+        {
+          "user": "a",
+          "at": 40
+        },
+        {
+          "user": "b",
+          "at": 9
+        },
+        {
+          "user": "a",
+          "at": 10
+        }
+      ]
+    },
+    "expected": [
+      {
+        "user": "a",
+        "session": 1,
+        "start": 10,
+        "end": 40,
+        "events": 2
+      },
+      {
+        "user": "a",
+        "session": 2,
+        "start": 80,
+        "end": 80,
+        "events": 1
+      },
+      {
+        "user": "b",
+        "session": 1,
+        "start": 9,
+        "end": 9,
+        "events": 1
+      }
+    ]
+  },
+  {
+    "name": "equal timestamps",
+    "input": {
+      "gap_seconds": 30,
+      "events": [
+        {
+          "user": "b",
+          "at": 1
+        },
+        {
+          "user": "b",
+          "at": 1
+        }
+      ]
+    },
+    "expected": [
+      {
+        "user": "b",
+        "session": 1,
+        "start": 1,
+        "end": 1,
+        "events": 2
+      }
+    ]
+  },
+  {
+    "name": "empty stream",
+    "input": {
+      "gap_seconds": 30,
+      "events": []
+    },
+    "expected": []
+  },
+  {
+    "name": "invalid gap",
+    "input": {
+      "events": [],
+      "gap_seconds": 0
+    },
+    "error": "positive integer"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "service-budget",
+  "title": "Service Error Budget Analyzer",
+  "bullet": "Aggregates request windows by service and calculates error-budget burn against a configurable availability target.",
+  "tags": [
+    "Python",
+    "SRE",
+    "observability",
+    "service level objectives",
+    "error budgets",
+    "reliability"
+  ]
+}

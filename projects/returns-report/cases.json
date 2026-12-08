@@ -1,0 +1,54 @@
+[
+  {
+    "name": "mixed reasons",
+    "input": {
+      "records": [
+        {
+          "reason": "fit",
+          "refund_cents": 100
+        },
+        {
+          "reason": "late",
+          "refund_cents": 60
+        },
+        {
+          "reason": "fit",
+          "refund_cents": 50
+        }
+      ]
+    },
+    "expected": [
+      {
+        "reason": "fit",
+        "count": 2,
+        "total": 150,
+        "average": 75
+      },
+      {
+        "reason": "late",
+        "count": 1,
+        "total": 60,
+        "average": 60
+      }
+    ]
+  },
+  {
+    "name": "empty report",
+    "input": {
+      "records": []
+    },
+    "expected": []
+  },
+  {
+    "name": "invalid amount",
+    "input": {
+      "records": [
+        {
+          "reason": "fit",
+          "refund_cents": "missing"
+        }
+      ]
+    },
+    "error": "finite numeric measure"
+  }
+]

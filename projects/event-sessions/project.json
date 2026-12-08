@@ -1,0 +1,13 @@
+{
+  "id": "event-sessions",
+  "title": "Event Session Analytics",
+  "bullet": "Groups unordered events into user sessions with SQLite window functions and reports duration boundaries and event counts.",
+  "tags": [
+    "Python",
+    "SQL",
+    "SQLite",
+    "window functions",
+    "analytics",
+    "data engineering"
+  ]
+}

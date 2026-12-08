@@ -1,0 +1,11 @@
+{
+  "id": "returns-report",
+  "title": "Return Reason Report",
+  "bullet": "Groups return records by reason and reports counts, total refund amounts and average refunds.",
+  "tags": [
+    "Python",
+    "reporting",
+    "retail analytics",
+    "returns"
+  ]
+}

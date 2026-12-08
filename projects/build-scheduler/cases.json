@@ -1,0 +1,79 @@
+[
+  {
+    "name": "parallel prerequisites",
+    "input": {
+      "tasks": {
+        "compile": {
+          "minutes": 4,
+          "depends_on": []
+        },
+        "lint": {
+          "minutes": 2,
+          "depends_on": []
+        },
+        "package": {
+          "minutes": 1,
+          "depends_on": [
+            "lint",
+            "compile"
+          ]
+        }
+      }
+    },
+    "expected": {
+      "finish_minutes": {
+        "compile": 4,
+        "lint": 2,
+        "package": 5
+      },
+      "critical_path": [
+        "compile",
+        "package"
+      ]
+    }
+  },
+  {
+    "name": "empty build",
+    "input": {
+      "tasks": {}
+    },
+    "expected": {
+      "finish_minutes": {},
+      "critical_path": []
+    }
+  },
+  {
+    "name": "cycle",
+    "input": {
+      "tasks": {
+        "a": {
+          "minutes": 1,
+          "depends_on": [
+            "b"
+          ]
+        },
+        "b": {
+          "minutes": 1,
+          "depends_on": [
+            "a"
+          ]
+        }
+      }
+    },
+    "error": "cyclic"
+  },
+  {
+    "name": "unknown dependency",
+    "input": {
+      "tasks": {
+        "a": {
+          "minutes": 1,
+          "depends_on": [
+            "absent"
+          ]
+        }
+      }
+    },
+    "error": "unknown dependency"
+  }
+]

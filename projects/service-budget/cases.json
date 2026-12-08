@@ -1,0 +1,77 @@
+[
+  {
+    "name": "weighted traffic",
+    "input": {
+      "target_percent": 95,
+      "windows": [
+        {
+          "service": "api",
+          "requests": 90,
+          "errors": 0
+        },
+        {
+          "service": "api",
+          "requests": 10,
+          "errors": 6
+        },
+        {
+          "service": "worker",
+          "requests": 20,
+          "errors": 1
+        }
+      ]
+    },
+    "expected": [
+      {
+        "service": "api",
+        "requests": 100,
+        "errors": 6,
+        "burn_rate": 1.2,
+        "over_budget": true
+      },
+      {
+        "service": "worker",
+        "requests": 20,
+        "errors": 1,
+        "burn_rate": 1.0,
+        "over_budget": false
+      }
+    ]
+  },
+  {
+    "name": "idle window",
+    "input": {
+      "target_percent": 95,
+      "windows": [
+        {
+          "service": "idle",
+          "requests": 0,
+          "errors": 0
+        }
+      ]
+    },
+    "expected": [
+      {
+        "service": "idle",
+        "requests": 0,
+        "errors": 0,
+        "burn_rate": null,
+        "over_budget": false
+      }
+    ]
+  },
+  {
+    "name": "impossible counts",
+    "input": {
+      "target_percent": 95,
+      "windows": [
+        {
+          "service": "api",
+          "requests": 1,
+          "errors": 2
+        }
+      ]
+    },
+    "error": "errors <= requests"
+  }
+]

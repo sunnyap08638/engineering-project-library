@@ -1,0 +1,13 @@
+{
+  "id": "build-scheduler",
+  "title": "Build Dependency Scheduler",
+  "bullet": "Computes earliest completion times and the critical path across parallel build tasks, with checks for cycles and missing dependencies.",
+  "tags": [
+    "Python",
+    "algorithms",
+    "DAG",
+    "topological sort",
+    "build systems",
+    "CI/CD"
+  ]
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "name": "case rounding",
+    "input": {
+      "inventory": [
+        {
+          "sku": "brush",
+          "on_hand": 5,
+          "inbound": 3,
+          "reserved": 2,
+          "daily_demand": 5,
+          "lead_days": 3,
+          "safety": 2,
+          "pack": 4
+        },
+        {
+          "sku": "wax",
+          "on_hand": 99,
+          "inbound": 3,
+          "reserved": 2,
+          "daily_demand": 5,
+          "lead_days": 3,
+          "safety": 2,
+          "pack": 4
+        }
+      ]
+    },
+    "expected": [
+      {
+        "sku": "brush",
+        "position": 6,
+        "target": 17,
+        "order_units": 12
+      }
+    ]
+  },
+  {
+    "name": "target met exactly",
+    "input": {
+      "inventory": [
+        {
+          "sku": "brush",
+          "on_hand": 16,
+          "inbound": 3,
+          "reserved": 2,
+          "daily_demand": 5,
+          "lead_days": 3,
+          "safety": 2,
+          "pack": 4
+        }
+      ]
+    },
+    "expected": []
+  },
+  {
+    "name": "duplicate items",
+    "input": {
+      "inventory": [
+        {
+          "sku": "brush",
+          "on_hand": 4,
+          "inbound": 3,
+          "reserved": 2,
+          "daily_demand": 5,
+          "lead_days": 3,
+          "safety": 2,
+          "pack": 4
+        },
+        {
+          "sku": "brush",
+          "on_hand": 4,
+          "inbound": 3,
+          "reserved": 2,
+          "daily_demand": 5,
+          "lead_days": 3,
+          "safety": 2,
+          "pack": 4
+        }
+      ]
+    },
+    "error": "unique"
+  },
+  {
+    "name": "invalid pack",
+    "input": {
+      "inventory": [
+        {
+          "sku": "brush",
+          "on_hand": 4,
+          "inbound": 3,
+          "reserved": 2,
+          "daily_demand": 5,
+          "lead_days": 3,
+          "safety": 2,
+          "pack": 0
+        }
+      ]
+    },
+    "error": "pack must be positive"
+  }
+]

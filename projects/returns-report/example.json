@@ -1,0 +1,16 @@
+{
+  "records": [
+    {
+      "reason": "fit",
+      "refund_cents": 100
+    },
+    {
+      "reason": "late",
+      "refund_cents": 60
+    },
+    {
+      "reason": "fit",
+      "refund_cents": 50
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "tasks": {
+    "compile": {
+      "minutes": 4,
+      "depends_on": []
+    },
+    "lint": {
+      "minutes": 2,
+      "depends_on": []
+    },
+    "package": {
+      "minutes": 1,
+      "depends_on": [
+        "lint",
+        "compile"
+      ]
+    }
+  }
+}

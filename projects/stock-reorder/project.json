@@ -1,0 +1,13 @@
+{
+  "id": "stock-reorder",
+  "title": "Inventory Reorder Planner",
+  "bullet": "Calculates reorder quantities from demand, supplier lead time, reservations and inbound stock, rounding purchases to full case packs.",
+  "tags": [
+    "Python",
+    "inventory",
+    "supply chain",
+    "retail",
+    "operations",
+    "replenishment"
+  ]
+}
